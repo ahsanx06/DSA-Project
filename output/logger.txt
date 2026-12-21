@@ -1,0 +1,1416 @@
+---- AI RESCUE ROBOTS SIMULATION RECORD ----
+Simulation Loaded: data/scenario_provided.txt
+Tick: 0 REQUEST ARRIVED: ID 1 at Loc 17 [MEDICAL, Urgency: 1]
+Tick: 0 REQUEST ARRIVED: ID 2 at Loc 31 [SEARCH, Urgency: 5]
+Tick: 0 REQUEST ARRIVED: ID 3 at Loc 23 [SUPPLY, Urgency: 2]
+Tick: 0 ASSIGNED: Request 1 Robot 2 Route cost: 7
+Tick: 0 ASSIGNED: Request 3 Robot 7 Route cost: 6
+Tick: 0 ASSIGNED: Request 2 Robot 9 Route cost: 5
+Tick: 1 Robot 2 travelling (Dist: 1, Battery left: 99)
+Tick: 1 Robot 7 travelling (Dist: 1, Battery left: 149)
+Tick: 1 Robot 9 travelling (Dist: 1, Battery left: 71)
+Tick: 2 REQUEST ARRIVED: ID 4 at Loc 10 [SEARCH, Urgency: 1]
+Tick: 2 Robot 2 travelling (Dist: 1, Battery left: 98)
+Tick: 2 Robot 7 travelling (Dist: 1, Battery left: 148)
+Tick: 2 Robot 9 travelling (Dist: 1, Battery left: 70)
+Tick: 2 ASSIGNED: Request 4 Robot 12 Route cost: 19
+Tick: 3 REQUEST ARRIVED: ID 5 at Loc 20 [FIRE, Urgency: 5]
+Tick: 3 Robot 2 travelling (Dist: 1, Battery left: 97)
+Tick: 3 Robot 7 travelling (Dist: 1, Battery left: 147)
+Tick: 3 Robot 9 travelling (Dist: 1, Battery left: 69)
+Tick: 3 Robot 12 travelling (Dist: 1, Battery left: 87)
+Tick: 3 ASSIGNED: Request 5 Robot 4 Route cost: 12
+Tick: 4 Robot 2 travelling (Dist: 1, Battery left: 96)
+Tick: 4 Robot 4 travelling (Dist: 1, Battery left: 119)
+Tick: 4 Robot 7 travelling (Dist: 1, Battery left: 146)
+Tick: 4 Robot 9 travelling (Dist: 1, Battery left: 68)
+Tick: 4 Robot 12 travelling (Dist: 1, Battery left: 86)
+Tick: 5 REQUEST ARRIVED: ID 6 at Loc 50 [SUPPLY, Urgency: 1]
+Tick: 5 REQUEST ARRIVED: ID 7 at Loc 33 [SEARCH, Urgency: 5]
+Tick: 5 Robot 2 travelling (Dist: 1, Battery left: 95)
+Tick: 5 Robot 4 travelling (Dist: 1, Battery left: 118)
+Tick: 5 Robot 7 travelling (Dist: 1, Battery left: 145)
+Tick: 5 Robot 9 travelling (Dist: 1, Battery left: 67)
+Tick: 5 Robot 9 arrived at Location 31 Performing Request 2
+Tick: 5 Robot 12 travelling (Dist: 1, Battery left: 85)
+Tick: 5 ASSIGNED: Request 7 Robot 8 Route cost: 9
+Tick: 5 ASSIGNED: Request 6 Robot 10 Route cost: 7
+Tick: 6 Robot 2 travelling (Dist: 1, Battery left: 94)
+Tick: 6 Robot 4 travelling (Dist: 1, Battery left: 117)
+Tick: 6 Robot 7 travelling (Dist: 1, Battery left: 144)
+Tick: 6 Robot 7 arrived at Location 23 Performing Request 3
+Tick: 6 Robot 8 travelling (Dist: 1, Battery left: 89)
+Tick: 6 Robot 9 working on Request 2 (Ticks left: 7, Battery: 65)
+Tick: 6 Robot 10 travelling (Dist: 1, Battery left: 109)
+Tick: 6 Robot 12 travelling (Dist: 1, Battery left: 84)
+Tick: 7 Robot 2 travelling (Dist: 1, Battery left: 93)
+Tick: 7 Robot 2 arrived at Location 17 Performing Request 1
+Tick: 7 Robot 4 travelling (Dist: 1, Battery left: 116)
+Tick: 7 Robot 7 working on Request 3 (Ticks left: 7, Battery: 142)
+Tick: 7 Robot 8 travelling (Dist: 1, Battery left: 88)
+Tick: 7 Robot 9 working on Request 2 (Ticks left: 6, Battery: 63)
+Tick: 7 Robot 10 travelling (Dist: 1, Battery left: 108)
+Tick: 7 Robot 12 travelling (Dist: 1, Battery left: 83)
+Tick: 8 Robot 2 working on Request 1 (Ticks left: 4, Battery: 91)
+Tick: 8 Robot 4 travelling (Dist: 1, Battery left: 115)
+Tick: 8 Robot 7 working on Request 3 (Ticks left: 6, Battery: 140)
+Tick: 8 Robot 8 travelling (Dist: 1, Battery left: 87)
+Tick: 8 Robot 9 working on Request 2 (Ticks left: 5, Battery: 61)
+Tick: 8 Robot 10 travelling (Dist: 1, Battery left: 107)
+Tick: 8 Robot 12 travelling (Dist: 1, Battery left: 82)
+Tick: 9 Robot 2 working on Request 1 (Ticks left: 3, Battery: 89)
+Tick: 9 Robot 4 travelling (Dist: 1, Battery left: 114)
+Tick: 9 Robot 7 working on Request 3 (Ticks left: 5, Battery: 138)
+Tick: 9 Robot 8 travelling (Dist: 1, Battery left: 86)
+Tick: 9 Robot 9 working on Request 2 (Ticks left: 4, Battery: 59)
+Tick: 9 Robot 10 travelling (Dist: 1, Battery left: 106)
+Tick: 9 Robot 12 travelling (Dist: 1, Battery left: 81)
+Tick: 10 REQUEST ARRIVED: ID 8 at Loc 15 [SUPPLY, Urgency: 5]
+Tick: 10 REQUEST ARRIVED: ID 9 at Loc 7 [MEDICAL, Urgency: 1]
+Tick: 10 REQUEST ARRIVED: ID 10 at Loc 33 [MEDICAL, Urgency: 3]
+Tick: 10 Robot 2 working on Request 1 (Ticks left: 2, Battery: 87)
+Tick: 10 Robot 4 travelling (Dist: 1, Battery left: 113)
+Tick: 10 Robot 7 working on Request 3 (Ticks left: 4, Battery: 136)
+Tick: 10 Robot 8 travelling (Dist: 1, Battery left: 85)
+Tick: 10 Robot 9 working on Request 2 (Ticks left: 3, Battery: 57)
+Tick: 10 Robot 10 travelling (Dist: 1, Battery left: 105)
+Tick: 10 Robot 12 travelling (Dist: 1, Battery left: 80)
+Tick: 10 ASSIGNED: Request 10 Robot 3 Route cost: 7
+Tick: 10 ASSIGNED: Request 8 Robot 6 Route cost: 14
+Tick: 11 Robot 2 working on Request 1 (Ticks left: 1, Battery: 85)
+Tick: 11 Completed: Robot 2 finished Request 1 Response time: 11 ticks
+Tick: 11 Robot 3 travelling (Dist: 1, Battery left: 79)
+Tick: 11 Robot 4 travelling (Dist: 1, Battery left: 112)
+Tick: 11 Robot 6 travelling (Dist: 1, Battery left: 119)
+Tick: 11 Robot 7 working on Request 3 (Ticks left: 3, Battery: 134)
+Tick: 11 Robot 8 travelling (Dist: 1, Battery left: 84)
+Tick: 11 Robot 9 working on Request 2 (Ticks left: 2, Battery: 55)
+Tick: 11 Robot 10 travelling (Dist: 1, Battery left: 104)
+Tick: 11 Robot 12 travelling (Dist: 1, Battery left: 79)
+Tick: 12 REQUEST ARRIVED: ID 11 at Loc 23 [SUPPLY, Urgency: 3]
+Tick: 12 REQUEST ARRIVED: ID 12 at Loc 52 [SUPPLY, Urgency: 2]
+Tick: 12 REQUEST ARRIVED: ID 13 at Loc 25 [MEDICAL, Urgency: 3]
+Tick: 12 Robot 3 travelling (Dist: 1, Battery left: 78)
+Tick: 12 Robot 4 travelling (Dist: 1, Battery left: 111)
+Tick: 12 Robot 6 travelling (Dist: 1, Battery left: 118)
+Tick: 12 Robot 7 working on Request 3 (Ticks left: 2, Battery: 132)
+Tick: 12 Robot 8 travelling (Dist: 1, Battery left: 83)
+Tick: 12 Robot 9 working on Request 2 (Ticks left: 1, Battery: 53)
+Tick: 12 Completed: Robot 9 finished Request 2 Response time: 12 ticks
+Tick: 12 Robot 10 travelling (Dist: 1, Battery left: 103)
+Tick: 12 Robot 10 arrived at Location 50 Performing Request 6
+Tick: 12 Robot 12 travelling (Dist: 1, Battery left: 78)
+Tick: 12 ASSIGNED: Request 13 Robot 2 Route cost: 4
+Tick: 12 ASSIGNED: Request 11 Robot 11 Route cost: 17
+Tick: 13 Robot 2 travelling (Dist: 1, Battery left: 84)
+Tick: 13 Robot 3 travelling (Dist: 1, Battery left: 77)
+Tick: 13 Robot 4 travelling (Dist: 1, Battery left: 110)
+Tick: 13 Robot 6 travelling (Dist: 1, Battery left: 117)
+Tick: 13 Robot 7 working on Request 3 (Ticks left: 1, Battery: 130)
+Tick: 13 Completed: Robot 7 finished Request 3 Response time: 13 ticks
+Tick: 13 Robot 8 travelling (Dist: 1, Battery left: 82)
+Tick: 13 Robot 10 working on Request 6 (Ticks left: 5, Battery: 101)
+Tick: 13 Robot 11 travelling (Dist: 1, Battery left: 109)
+Tick: 13 Robot 12 travelling (Dist: 1, Battery left: 77)
+Tick: 13 ASSIGNED: Request 12 Robot 7 Route cost: 14
+Tick: 14 Robot 2 travelling (Dist: 1, Battery left: 83)
+Tick: 14 Robot 3 travelling (Dist: 1, Battery left: 76)
+Tick: 14 Robot 4 travelling (Dist: 1, Battery left: 109)
+Tick: 14 Robot 6 travelling (Dist: 1, Battery left: 116)
+Tick: 14 Robot 7 travelling (Dist: 1, Battery left: 129)
+Tick: 14 Robot 8 travelling (Dist: 1, Battery left: 81)
+Tick: 14 Robot 8 arrived at Location 33 Performing Request 7
+Tick: 14 Robot 10 working on Request 6 (Ticks left: 4, Battery: 99)
+Tick: 14 Robot 11 travelling (Dist: 1, Battery left: 108)
+Tick: 14 Robot 12 travelling (Dist: 1, Battery left: 76)
+Tick: 15 REQUEST ARRIVED: ID 14 at Loc 25 [FIRE, Urgency: 3]
+Tick: 15 REQUEST ARRIVED: ID 15 at Loc 33 [MEDICAL, Urgency: 2]
+Tick: 15 Robot 2 travelling (Dist: 1, Battery left: 82)
+Tick: 15 Robot 3 travelling (Dist: 1, Battery left: 75)
+Tick: 15 Robot 4 travelling (Dist: 1, Battery left: 108)
+Tick: 15 Robot 4 arrived at Location 20 Performing Request 5
+Tick: 15 Robot 6 travelling (Dist: 1, Battery left: 115)
+Tick: 15 Robot 7 travelling (Dist: 1, Battery left: 128)
+Tick: 15 Robot 8 working on Request 7 (Ticks left: 6, Battery: 79)
+Tick: 15 Robot 10 working on Request 6 (Ticks left: 3, Battery: 97)
+Tick: 15 Robot 11 travelling (Dist: 1, Battery left: 107)
+Tick: 15 Robot 12 travelling (Dist: 1, Battery left: 75)
+Tick: 15 ASSIGNED: Request 15 Robot 1 Route cost: 11
+Tick: 15 ASSIGNED: Request 14 Robot 5 Route cost: 6
+Tick: 16 Robot 1 travelling (Dist: 1, Battery left: 99)
+Tick: 16 Robot 2 travelling (Dist: 1, Battery left: 81)
+Tick: 16 Robot 2 arrived at Location 25 Performing Request 13
+Tick: 16 Robot 3 travelling (Dist: 1, Battery left: 74)
+Tick: 16 Robot 4 working on Request 5 (Ticks left: 4, Battery: 106)
+Tick: 16 Robot 5 travelling (Dist: 1, Battery left: 119)
+Tick: 16 Robot 6 travelling (Dist: 1, Battery left: 114)
+Tick: 16 Robot 7 travelling (Dist: 1, Battery left: 127)
+Tick: 16 Robot 8 working on Request 7 (Ticks left: 5, Battery: 77)
+Tick: 16 Robot 10 working on Request 6 (Ticks left: 2, Battery: 95)
+Tick: 16 Robot 11 travelling (Dist: 1, Battery left: 106)
+Tick: 16 Robot 12 travelling (Dist: 1, Battery left: 74)
+Tick: 17 Robot 1 travelling (Dist: 1, Battery left: 98)
+Tick: 17 Robot 2 working on Request 13 (Ticks left: 6, Battery: 79)
+Tick: 17 Robot 3 travelling (Dist: 1, Battery left: 73)
+Tick: 17 Robot 3 arrived at Location 33 Performing Request 10
+Tick: 17 Robot 4 working on Request 5 (Ticks left: 3, Battery: 104)
+Tick: 17 Robot 5 travelling (Dist: 1, Battery left: 118)
+Tick: 17 Robot 6 travelling (Dist: 1, Battery left: 113)
+Tick: 17 Robot 7 travelling (Dist: 1, Battery left: 126)
+Tick: 17 Robot 8 working on Request 7 (Ticks left: 4, Battery: 75)
+Tick: 17 Robot 10 working on Request 6 (Ticks left: 1, Battery: 93)
+Tick: 17 Completed: Robot 10 finished Request 6 Response time: 12 ticks
+Tick: 17 Robot 11 travelling (Dist: 1, Battery left: 105)
+Tick: 17 Robot 12 travelling (Dist: 1, Battery left: 73)
+Tick: 18 Robot 1 travelling (Dist: 1, Battery left: 97)
+Tick: 18 Robot 2 working on Request 13 (Ticks left: 5, Battery: 77)
+Tick: 18 Robot 3 working on Request 10 (Ticks left: 6, Battery: 71)
+Tick: 18 Robot 4 working on Request 5 (Ticks left: 2, Battery: 102)
+Tick: 18 Robot 5 travelling (Dist: 1, Battery left: 117)
+Tick: 18 Robot 6 travelling (Dist: 1, Battery left: 112)
+Tick: 18 Robot 7 travelling (Dist: 1, Battery left: 125)
+Tick: 18 Robot 8 working on Request 7 (Ticks left: 3, Battery: 73)
+Tick: 18 Robot 11 travelling (Dist: 1, Battery left: 104)
+Tick: 18 Robot 12 travelling (Dist: 1, Battery left: 72)
+Tick: 19 Robot 1 travelling (Dist: 1, Battery left: 96)
+Tick: 19 Robot 2 working on Request 13 (Ticks left: 4, Battery: 75)
+Tick: 19 Robot 3 working on Request 10 (Ticks left: 5, Battery: 69)
+Tick: 19 Robot 4 working on Request 5 (Ticks left: 1, Battery: 100)
+Tick: 19 Completed: Robot 4 finished Request 5 Response time: 16 ticks
+Tick: 19 Robot 5 travelling (Dist: 1, Battery left: 116)
+Tick: 19 Robot 6 travelling (Dist: 1, Battery left: 111)
+Tick: 19 Robot 7 travelling (Dist: 1, Battery left: 124)
+Tick: 19 Robot 8 working on Request 7 (Ticks left: 2, Battery: 71)
+Tick: 19 Robot 11 travelling (Dist: 1, Battery left: 103)
+Tick: 19 Robot 12 travelling (Dist: 1, Battery left: 71)
+Tick: 20 Event: Connection 22 BLOCKED
+Tick: 20 Robot 1 travelling (Dist: 1, Battery left: 95)
+Tick: 20 Robot 2 working on Request 13 (Ticks left: 3, Battery: 73)
+Tick: 20 Robot 3 working on Request 10 (Ticks left: 4, Battery: 67)
+Tick: 20 Robot 5 travelling (Dist: 1, Battery left: 115)
+Tick: 20 Robot 6 travelling (Dist: 1, Battery left: 110)
+Tick: 20 Robot 7 travelling (Dist: 1, Battery left: 123)
+Tick: 20 Robot 8 working on Request 7 (Ticks left: 1, Battery: 69)
+Tick: 20 Completed: Robot 8 finished Request 7 Response time: 15 ticks
+Tick: 20 Robot 11 travelling (Dist: 1, Battery left: 102)
+Tick: 20 Robot 12 travelling (Dist: 1, Battery left: 70)
+Tick: 21 Robot 1 travelling (Dist: 1, Battery left: 94)
+Tick: 21 Robot 2 working on Request 13 (Ticks left: 2, Battery: 71)
+Tick: 21 Robot 3 working on Request 10 (Ticks left: 3, Battery: 65)
+Tick: 21 Robot 5 travelling (Dist: 1, Battery left: 114)
+Tick: 21 Robot 5 arrived at Location 25 Performing Request 14
+Tick: 21 Robot 6 travelling (Dist: 1, Battery left: 109)
+Tick: 21 Robot 7 travelling (Dist: 1, Battery left: 122)
+Tick: 21 Robot 11 travelling (Dist: 1, Battery left: 101)
+Tick: 21 Robot 12 travelling (Dist: 1, Battery left: 69)
+Tick: 21 Robot 12 arrived at Location 10 Performing Request 4
+Tick: 22 Robot 1 travelling (Dist: 1, Battery left: 93)
+Tick: 22 Robot 2 working on Request 13 (Ticks left: 1, Battery: 69)
+Tick: 22 Completed: Robot 2 finished Request 13 Response time: 10 ticks
+Tick: 22 Robot 3 working on Request 10 (Ticks left: 2, Battery: 63)
+Tick: 22 Robot 5 working on Request 14 (Ticks left: 3, Battery: 112)
+Tick: 22 Robot 6 travelling (Dist: 1, Battery left: 108)
+Tick: 22 Robot 7 travelling (Dist: 1, Battery left: 121)
+Tick: 22 Robot 11 travelling (Dist: 1, Battery left: 100)
+Tick: 22 Robot 12 working on Request 4 (Ticks left: 6, Battery: 67)
+Tick: 23 REQUEST ARRIVED: ID 16 at Loc 55 [FIRE, Urgency: 1]
+Tick: 23 Robot 1 travelling (Dist: 1, Battery left: 92)
+Tick: 23 Robot 3 working on Request 10 (Ticks left: 1, Battery: 61)
+Tick: 23 Completed: Robot 3 finished Request 10 Response time: 13 ticks
+Tick: 23 Robot 5 working on Request 14 (Ticks left: 2, Battery: 110)
+Tick: 23 Robot 6 travelling (Dist: 1, Battery left: 107)
+Tick: 23 Robot 7 travelling (Dist: 1, Battery left: 120)
+Tick: 23 Robot 11 travelling (Dist: 1, Battery left: 99)
+Tick: 23 Robot 12 working on Request 4 (Ticks left: 5, Battery: 65)
+Tick: 23 ASSIGNED: Request 16 Robot 4 Route cost: 15
+Tick: 24 Robot 1 travelling (Dist: 1, Battery left: 91)
+Tick: 24 Robot 4 travelling (Dist: 1, Battery left: 99)
+Tick: 24 Robot 5 working on Request 14 (Ticks left: 1, Battery: 108)
+Tick: 24 Completed: Robot 5 finished Request 14 Response time: 9 ticks
+Tick: 24 Robot 6 travelling (Dist: 1, Battery left: 106)
+Tick: 24 Robot 6 arrived at Location 15 Performing Request 8
+Tick: 24 Robot 7 travelling (Dist: 1, Battery left: 119)
+Tick: 24 Robot 11 travelling (Dist: 1, Battery left: 98)
+Tick: 24 Robot 12 working on Request 4 (Ticks left: 4, Battery: 63)
+Tick: 25 Robot 1 travelling (Dist: 1, Battery left: 90)
+Tick: 25 Robot 4 travelling (Dist: 1, Battery left: 98)
+Tick: 25 Robot 6 working on Request 8 (Ticks left: 2, Battery: 104)
+Tick: 25 Robot 7 travelling (Dist: 1, Battery left: 118)
+Tick: 25 Robot 11 travelling (Dist: 1, Battery left: 97)
+Tick: 25 Robot 12 working on Request 4 (Ticks left: 3, Battery: 61)
+Tick: 26 Robot 1 travelling (Dist: 1, Battery left: 89)
+Tick: 26 Robot 1 arrived at Location 33 Performing Request 15
+Tick: 26 Robot 4 travelling (Dist: 1, Battery left: 97)
+Tick: 26 Robot 6 working on Request 8 (Ticks left: 1, Battery: 102)
+Tick: 26 Completed: Robot 6 finished Request 8 Response time: 16 ticks
+Tick: 26 Robot 7 travelling (Dist: 1, Battery left: 117)
+Tick: 26 Robot 11 travelling (Dist: 1, Battery left: 96)
+Tick: 26 Robot 12 working on Request 4 (Ticks left: 2, Battery: 59)
+Tick: 27 Robot 1 working on Request 15 (Ticks left: 7, Battery: 87)
+Tick: 27 Robot 4 travelling (Dist: 1, Battery left: 96)
+Tick: 27 Robot 7 travelling (Dist: 1, Battery left: 116)
+Tick: 27 Robot 7 arrived at Location 52 Performing Request 12
+Tick: 27 Robot 11 travelling (Dist: 1, Battery left: 95)
+Tick: 27 Robot 12 working on Request 4 (Ticks left: 1, Battery: 57)
+Tick: 27 Completed: Robot 12 finished Request 4 Response time: 25 ticks
+Tick: 28 Robot 1 working on Request 15 (Ticks left: 6, Battery: 85)
+Tick: 28 Robot 4 travelling (Dist: 1, Battery left: 95)
+Tick: 28 Robot 7 working on Request 12 (Ticks left: 3, Battery: 114)
+Tick: 28 Robot 11 travelling (Dist: 1, Battery left: 94)
+Tick: 29 Robot 1 working on Request 15 (Ticks left: 5, Battery: 83)
+Tick: 29 Robot 4 travelling (Dist: 1, Battery left: 94)
+Tick: 29 Robot 7 working on Request 12 (Ticks left: 2, Battery: 112)
+Tick: 29 Robot 11 travelling (Dist: 1, Battery left: 93)
+Tick: 29 Robot 11 arrived at Location 23 Performing Request 11
+Tick: 30 Robot 1 working on Request 15 (Ticks left: 4, Battery: 81)
+Tick: 30 Robot 4 travelling (Dist: 1, Battery left: 93)
+Tick: 30 Robot 7 working on Request 12 (Ticks left: 1, Battery: 110)
+Tick: 30 Completed: Robot 7 finished Request 12 Response time: 18 ticks
+Tick: 30 Robot 11 working on Request 11 (Ticks left: 2, Battery: 91)
+Tick: 31 Robot 1 working on Request 15 (Ticks left: 3, Battery: 79)
+Tick: 31 Robot 4 travelling (Dist: 1, Battery left: 92)
+Tick: 31 Robot 11 working on Request 11 (Ticks left: 1, Battery: 89)
+Tick: 31 Completed: Robot 11 finished Request 11 Response time: 19 ticks
+Tick: 32 Robot 1 working on Request 15 (Ticks left: 2, Battery: 77)
+Tick: 32 Robot 4 travelling (Dist: 1, Battery left: 91)
+Tick: 33 Robot 1 working on Request 15 (Ticks left: 1, Battery: 75)
+Tick: 33 Completed: Robot 1 finished Request 15 Response time: 18 ticks
+Tick: 33 Robot 4 travelling (Dist: 1, Battery left: 90)
+Tick: 34 Robot 4 travelling (Dist: 1, Battery left: 89)
+Tick: 35 Event: Connection 3 BLOCKED
+Tick: 35 Robot 4 travelling (Dist: 1, Battery left: 88)
+Tick: 36 Robot 4 travelling (Dist: 1, Battery left: 87)
+Tick: 37 Robot 4 travelling (Dist: 1, Battery left: 86)
+Tick: 38 Robot 4 travelling (Dist: 1, Battery left: 85)
+Tick: 38 Robot 4 arrived at Location 55 Performing Request 16
+Tick: 39 REQUEST ARRIVED: ID 17 at Loc 53 [FIRE, Urgency: 4]
+Tick: 39 Robot 4 working on Request 16 (Ticks left: 8, Battery: 83)
+Tick: 39 ASSIGNED: Request 17 Robot 5 Route cost: 13
+Tick: 40 REQUEST ARRIVED: ID 18 at Loc 30 [MEDICAL, Urgency: 5]
+Tick: 40 Robot 4 working on Request 16 (Ticks left: 7, Battery: 81)
+Tick: 40 Robot 5 travelling (Dist: 1, Battery left: 107)
+Tick: 40 ASSIGNED: Request 18 Robot 11 Route cost: 1
+Tick: 41 REQUEST ARRIVED: ID 19 at Loc 45 [MEDICAL, Urgency: 1]
+Tick: 41 Robot 4 working on Request 16 (Ticks left: 6, Battery: 79)
+Tick: 41 Robot 5 travelling (Dist: 1, Battery left: 106)
+Tick: 41 Robot 11 travelling (Dist: 1, Battery left: 88)
+Tick: 41 Robot 11 arrived at Location 30 Performing Request 18
+Tick: 41 ASSIGNED: Request 19 Robot 1 Route cost: 4
+Tick: 42 Robot 1 travelling (Dist: 1, Battery left: 74)
+Tick: 42 Robot 4 working on Request 16 (Ticks left: 5, Battery: 77)
+Tick: 42 Robot 5 travelling (Dist: 1, Battery left: 105)
+Tick: 42 Robot 11 working on Request 18 (Ticks left: 3, Battery: 86)
+Tick: 43 Robot 1 travelling (Dist: 1, Battery left: 73)
+Tick: 43 Robot 4 working on Request 16 (Ticks left: 4, Battery: 75)
+Tick: 43 Robot 5 travelling (Dist: 1, Battery left: 104)
+Tick: 43 Robot 11 working on Request 18 (Ticks left: 2, Battery: 84)
+Tick: 44 Robot 1 travelling (Dist: 1, Battery left: 72)
+Tick: 44 Robot 4 working on Request 16 (Ticks left: 3, Battery: 73)
+Tick: 44 Robot 5 travelling (Dist: 1, Battery left: 103)
+Tick: 44 Robot 11 working on Request 18 (Ticks left: 1, Battery: 82)
+Tick: 44 Completed: Robot 11 finished Request 18 Response time: 4 ticks
+Tick: 45 Event: Station 19 DOWN
+Tick: 45 Robot 1 travelling (Dist: 1, Battery left: 71)
+Tick: 45 Robot 1 arrived at Location 45 Performing Request 19
+Tick: 45 Robot 4 working on Request 16 (Ticks left: 2, Battery: 71)
+Tick: 45 Robot 5 travelling (Dist: 1, Battery left: 102)
+Tick: 46 REQUEST ARRIVED: ID 20 at Loc 27 [FIRE, Urgency: 5]
+Tick: 46 Robot 1 working on Request 19 (Ticks left: 3, Battery: 69)
+Tick: 46 Robot 4 working on Request 16 (Ticks left: 1, Battery: 69)
+Tick: 46 Completed: Robot 4 finished Request 16 Response time: 23 ticks
+Tick: 46 Robot 5 travelling (Dist: 1, Battery left: 101)
+Tick: 46 ASSIGNED: Request 20 Robot 4 Route cost: 11
+Tick: 47 Robot 1 working on Request 19 (Ticks left: 2, Battery: 67)
+Tick: 47 Robot 4 travelling (Dist: 1, Battery left: 68)
+Tick: 47 Robot 5 travelling (Dist: 1, Battery left: 100)
+Tick: 48 Robot 1 working on Request 19 (Ticks left: 1, Battery: 65)
+Tick: 48 Completed: Robot 1 finished Request 19 Response time: 7 ticks
+Tick: 48 Robot 4 travelling (Dist: 1, Battery left: 67)
+Tick: 48 Robot 5 travelling (Dist: 1, Battery left: 99)
+Tick: 49 REQUEST ARRIVED: ID 21 at Loc 15 [SUPPLY, Urgency: 1]
+Tick: 49 Robot 4 travelling (Dist: 1, Battery left: 66)
+Tick: 49 Robot 5 travelling (Dist: 1, Battery left: 98)
+Tick: 49 ASSIGNED: Request 21 Robot 6 Route cost: 0
+Tick: 50 Robot 4 travelling (Dist: 1, Battery left: 65)
+Tick: 50 Robot 5 travelling (Dist: 1, Battery left: 97)
+Tick: 50 Robot 6 already at Loc 15 -> PERFORMING Request 21
+Tick: 51 Robot 4 travelling (Dist: 1, Battery left: 64)
+Tick: 51 Robot 5 travelling (Dist: 1, Battery left: 96)
+Tick: 51 Robot 6 working on Request 21 (Ticks left: 2, Battery: 100)
+Tick: 52 REQUEST ARRIVED: ID 22 at Loc 44 [FIRE, Urgency: 1]
+Tick: 52 Robot 4 travelling (Dist: 1, Battery left: 63)
+Tick: 52 Robot 5 travelling (Dist: 1, Battery left: 95)
+Tick: 52 Robot 5 arrived at Location 53 Performing Request 17
+Tick: 52 Robot 6 working on Request 21 (Ticks left: 1, Battery: 98)
+Tick: 52 Completed: Robot 6 finished Request 21 Response time: 3 ticks
+Tick: 52 ASSIGNED: Request 22 Robot 10 Route cost: 12
+Tick: 53 Robot 4 travelling (Dist: 1, Battery left: 62)
+Tick: 53 Robot 5 working on Request 17 (Ticks left: 5, Battery: 93)
+Tick: 53 Robot 10 travelling (Dist: 1, Battery left: 92)
+Tick: 54 Robot 4 travelling (Dist: 1, Battery left: 61)
+Tick: 54 Robot 5 working on Request 17 (Ticks left: 4, Battery: 91)
+Tick: 54 Robot 10 travelling (Dist: 1, Battery left: 91)
+Tick: 55 Event: Connection 22 UNBLOCKED
+Tick: 55 Robot 4 travelling (Dist: 1, Battery left: 60)
+Tick: 55 Robot 5 working on Request 17 (Ticks left: 3, Battery: 89)
+Tick: 55 Robot 10 travelling (Dist: 1, Battery left: 90)
+Tick: 56 Robot 4 travelling (Dist: 1, Battery left: 59)
+Tick: 56 Robot 5 working on Request 17 (Ticks left: 2, Battery: 87)
+Tick: 56 Robot 10 travelling (Dist: 1, Battery left: 89)
+Tick: 57 REQUEST ARRIVED: ID 23 at Loc 31 [SUPPLY, Urgency: 1]
+Tick: 57 Robot 4 travelling (Dist: 1, Battery left: 58)
+Tick: 57 Robot 4 arrived at Location 27 Performing Request 20
+Tick: 57 Robot 5 working on Request 17 (Ticks left: 1, Battery: 85)
+Tick: 57 Completed: Robot 5 finished Request 17 Response time: 18 ticks
+Tick: 57 Robot 10 travelling (Dist: 1, Battery left: 88)
+Tick: 57 ASSIGNED: Request 23 Robot 11 Route cost: 3
+Tick: 58 Robot 4 working on Request 20 (Ticks left: 3, Battery: 56)
+Tick: 58 Robot 10 travelling (Dist: 1, Battery left: 87)
+Tick: 58 Robot 11 travelling (Dist: 1, Battery left: 81)
+Tick: 59 Robot 4 working on Request 20 (Ticks left: 2, Battery: 54)
+Tick: 59 Robot 10 travelling (Dist: 1, Battery left: 86)
+Tick: 59 Robot 11 travelling (Dist: 1, Battery left: 80)
+Tick: 60 Event: Connection 11 UNBLOCKED
+Tick: 60 REQUEST ARRIVED: ID 24 at Loc 26 [FIRE, Urgency: 2]
+Tick: 60 Robot 4 working on Request 20 (Ticks left: 1, Battery: 52)
+Tick: 60 Completed: Robot 4 finished Request 20 Response time: 14 ticks
+Tick: 60 Robot 10 travelling (Dist: 1, Battery left: 85)
+Tick: 60 Robot 11 travelling (Dist: 1, Battery left: 79)
+Tick: 60 Robot 11 arrived at Location 31 Performing Request 23
+Tick: 60 ASSIGNED: Request 9 Robot 2 Route cost: 27
+Tick: 60 ASSIGNED: Request 24 Robot 4 Route cost: 1
+Tick: 61 Robot 2 travelling (Dist: 1, Battery left: 68)
+Tick: 61 Robot 4 travelling (Dist: 1, Battery left: 51)
+Tick: 61 Robot 4 arrived at Location 26 Performing Request 24
+Tick: 61 Robot 10 travelling (Dist: 1, Battery left: 84)
+Tick: 61 Robot 11 working on Request 23 (Ticks left: 4, Battery: 77)
+Tick: 62 Robot 2 travelling (Dist: 1, Battery left: 67)
+Tick: 62 Robot 4 working on Request 24 (Ticks left: 6, Battery: 49)
+Tick: 62 Robot 10 travelling (Dist: 1, Battery left: 83)
+Tick: 62 Robot 11 working on Request 23 (Ticks left: 3, Battery: 75)
+Tick: 63 REQUEST ARRIVED: ID 25 at Loc 14 [SUPPLY, Urgency: 5]
+Tick: 63 Robot 2 travelling (Dist: 1, Battery left: 66)
+Tick: 63 Robot 4 working on Request 24 (Ticks left: 5, Battery: 47)
+Tick: 63 Robot 10 travelling (Dist: 1, Battery left: 82)
+Tick: 63 Robot 11 working on Request 23 (Ticks left: 2, Battery: 73)
+Tick: 63 ASSIGNED: Request 25 Robot 12 Route cost: 22
+Tick: 64 Robot 2 travelling (Dist: 1, Battery left: 65)
+Tick: 64 Robot 4 working on Request 24 (Ticks left: 4, Battery: 45)
+Tick: 64 Robot 10 travelling (Dist: 1, Battery left: 81)
+Tick: 64 Robot 10 arrived at Location 44 Performing Request 22
+Tick: 64 Robot 11 working on Request 23 (Ticks left: 1, Battery: 71)
+Tick: 64 Completed: Robot 11 finished Request 23 Response time: 7 ticks
+Tick: 64 Robot 12 travelling (Dist: 1, Battery left: 56)
+Tick: 65 Robot 2 travelling (Dist: 1, Battery left: 64)
+Tick: 65 Robot 4 working on Request 24 (Ticks left: 3, Battery: 43)
+Tick: 65 Robot 10 working on Request 22 (Ticks left: 8, Battery: 79)
+Tick: 65 Robot 12 travelling (Dist: 1, Battery left: 55)
+Tick: 66 Robot 2 travelling (Dist: 1, Battery left: 63)
+Tick: 66 Robot 4 working on Request 24 (Ticks left: 2, Battery: 41)
+Tick: 66 Robot 10 working on Request 22 (Ticks left: 7, Battery: 77)
+Tick: 66 Robot 12 travelling (Dist: 1, Battery left: 54)
+Tick: 67 Robot 2 travelling (Dist: 1, Battery left: 62)
+Tick: 67 Robot 4 working on Request 24 (Ticks left: 1, Battery: 39)
+Tick: 67 Completed: Robot 4 finished Request 24 Response time: 7 ticks
+Tick: 67 Robot 10 working on Request 22 (Ticks left: 6, Battery: 75)
+Tick: 67 Robot 12 travelling (Dist: 1, Battery left: 53)
+Tick: 67 Low Battery: Robot 4 39/120 heading to Station 34
+Tick: 68 REQUEST ARRIVED: ID 26 at Loc 22 [FIRE, Urgency: 2]
+Tick: 68 Robot 2 travelling (Dist: 1, Battery left: 61)
+Tick: 68 Robot 4 returning to Station 34 Dist: 1, Battery left: 38
+Tick: 68 Robot 10 working on Request 22 (Ticks left: 5, Battery: 73)
+Tick: 68 Robot 12 travelling (Dist: 1, Battery left: 52)
+Tick: 68 ASSIGNED: Request 26 Robot 11 Route cost: 8
+Tick: 69 Robot 2 travelling (Dist: 1, Battery left: 60)
+Tick: 69 Robot 4 returning to Station 34 Dist: 1, Battery left: 37
+Tick: 69 Robot 10 working on Request 22 (Ticks left: 4, Battery: 71)
+Tick: 69 Robot 11 travelling (Dist: 1, Battery left: 70)
+Tick: 69 Robot 12 travelling (Dist: 1, Battery left: 51)
+Tick: 70 Event: Connection 28 BLOCKED
+Tick: 70 Robot 2 travelling (Dist: 1, Battery left: 59)
+Tick: 70 Robot 4 returning to Station 34 Dist: 1, Battery left: 36
+Tick: 70 Robot 10 working on Request 22 (Ticks left: 3, Battery: 69)
+Tick: 70 Robot 11 travelling (Dist: 1, Battery left: 69)
+Tick: 70 Robot 12 travelling (Dist: 1, Battery left: 50)
+Tick: 71 REQUEST ARRIVED: ID 27 at Loc 27 [MEDICAL, Urgency: 4]
+Tick: 71 Robot 2 travelling (Dist: 1, Battery left: 58)
+Tick: 71 Robot 4 returning to Station 34 Dist: 1, Battery left: 35
+Tick: 71 Robot 4 reached Station 34 Recharging
+Tick: 71 Robot 10 working on Request 22 (Ticks left: 2, Battery: 67)
+Tick: 71 Robot 11 travelling (Dist: 1, Battery left: 68)
+Tick: 71 Robot 12 travelling (Dist: 1, Battery left: 49)
+Tick: 71 ASSIGNED: Request 27 Robot 3 Route cost: 6
+Tick: 72 Robot 2 travelling (Dist: 1, Battery left: 57)
+Tick: 72 Robot 3 travelling (Dist: 1, Battery left: 60)
+Tick: 72 Robot 10 working on Request 22 (Ticks left: 1, Battery: 65)
+Tick: 72 Completed: Robot 10 finished Request 22 Response time: 20 ticks
+Tick: 72 Robot 11 travelling (Dist: 1, Battery left: 67)
+Tick: 72 Robot 12 travelling (Dist: 1, Battery left: 48)
+Tick: 73 Robot 2 travelling (Dist: 1, Battery left: 56)
+Tick: 73 Robot 3 travelling (Dist: 1, Battery left: 59)
+Tick: 73 Robot 11 travelling (Dist: 1, Battery left: 66)
+Tick: 73 Robot 12 travelling (Dist: 1, Battery left: 47)
+Tick: 74 Robot 2 travelling (Dist: 1, Battery left: 55)
+Tick: 74 Robot 3 travelling (Dist: 1, Battery left: 58)
+Tick: 74 Robot 11 travelling (Dist: 1, Battery left: 65)
+Tick: 74 Robot 12 travelling (Dist: 1, Battery left: 46)
+Tick: 75 Event: Request 21urgency updated to 5
+Tick: 75 Robot 2 travelling (Dist: 1, Battery left: 54)
+Tick: 75 Robot 3 travelling (Dist: 1, Battery left: 57)
+Tick: 75 Robot 11 travelling (Dist: 1, Battery left: 64)
+Tick: 75 Robot 12 travelling (Dist: 1, Battery left: 45)
+Tick: 76 Robot 2 travelling (Dist: 1, Battery left: 53)
+Tick: 76 Robot 3 travelling (Dist: 1, Battery left: 56)
+Tick: 76 Robot 11 travelling (Dist: 1, Battery left: 63)
+Tick: 76 Robot 11 arrived at Location 22 Performing Request 26
+Tick: 76 Robot 12 travelling (Dist: 1, Battery left: 44)
+Tick: 77 Robot 2 travelling (Dist: 1, Battery left: 52)
+Tick: 77 Robot 3 travelling (Dist: 1, Battery left: 55)
+Tick: 77 Robot 3 arrived at Location 27 Performing Request 27
+Tick: 77 Robot 11 working on Request 26 (Ticks left: 2, Battery: 61)
+Tick: 77 Robot 12 travelling (Dist: 1, Battery left: 43)
+Tick: 78 Robot 2 travelling (Dist: 1, Battery left: 51)
+Tick: 78 Robot 3 working on Request 27 (Ticks left: 2, Battery: 53)
+Tick: 78 Robot 11 working on Request 26 (Ticks left: 1, Battery: 59)
+Tick: 78 Completed: Robot 11 finished Request 26 Response time: 10 ticks
+Tick: 78 Robot 12 travelling (Dist: 1, Battery left: 42)
+Tick: 79 Robot 2 travelling (Dist: 1, Battery left: 50)
+Tick: 79 Robot 3 working on Request 27 (Ticks left: 1, Battery: 51)
+Tick: 79 Completed: Robot 3 finished Request 27 Response time: 8 ticks
+Tick: 79 Robot 12 travelling (Dist: 1, Battery left: 41)
+Tick: 80 Event: Robot 2 went offline
+Tick: 80 REQUEST ARRIVED: ID 28 at Loc 8 [MEDICAL, Urgency: 4]
+Tick: 80 Robot 12 travelling (Dist: 1, Battery left: 40)
+Tick: 80 ASSIGNED: Request 9 Robot 3 Route cost: 22
+Tick: 80 ASSIGNED: Request 28 Robot 11 Route cost: 8
+Tick: 81 Robot 3 travelling (Dist: 1, Battery left: 50)
+Tick: 81 Robot 11 travelling (Dist: 1, Battery left: 58)
+Tick: 81 Robot 12 travelling (Dist: 1, Battery left: 39)
+Tick: 82 REQUEST ARRIVED: ID 29 at Loc 54 [SEARCH, Urgency: 3]
+Tick: 82 Robot 3 travelling (Dist: 1, Battery left: 49)
+Tick: 82 Robot 11 travelling (Dist: 1, Battery left: 57)
+Tick: 82 Robot 12 travelling (Dist: 1, Battery left: 38)
+Tick: 82 ASSIGNED: Request 29 Robot 8 Route cost: 8
+Tick: 83 Robot 3 travelling (Dist: 1, Battery left: 48)
+Tick: 83 Robot 8 travelling (Dist: 1, Battery left: 68)
+Tick: 83 Robot 11 travelling (Dist: 1, Battery left: 56)
+Tick: 83 Robot 12 travelling (Dist: 1, Battery left: 37)
+Tick: 84 Robot 3 travelling (Dist: 1, Battery left: 47)
+Tick: 84 Robot 8 travelling (Dist: 1, Battery left: 67)
+Tick: 84 Robot 11 travelling (Dist: 1, Battery left: 55)
+Tick: 84 Robot 12 travelling (Dist: 1, Battery left: 36)
+Tick: 85 Robot 3 travelling (Dist: 1, Battery left: 46)
+Tick: 85 Robot 8 travelling (Dist: 1, Battery left: 66)
+Tick: 85 Robot 11 travelling (Dist: 1, Battery left: 54)
+Tick: 85 Robot 12 travelling (Dist: 1, Battery left: 35)
+Tick: 85 Robot 12 arrived at Location 14 Performing Request 25
+Tick: 86 Robot 3 travelling (Dist: 1, Battery left: 45)
+Tick: 86 Robot 8 travelling (Dist: 1, Battery left: 65)
+Tick: 86 Robot 11 travelling (Dist: 1, Battery left: 53)
+Tick: 86 Robot 12 working on Request 25 (Ticks left: 6, Battery: 33)
+Tick: 87 Robot 3 travelling (Dist: 1, Battery left: 44)
+Tick: 87 Robot 8 travelling (Dist: 1, Battery left: 64)
+Tick: 87 Robot 11 travelling (Dist: 1, Battery left: 52)
+Tick: 87 Robot 12 working on Request 25 (Ticks left: 5, Battery: 31)
+Tick: 88 REQUEST ARRIVED: ID 30 at Loc 11 [MEDICAL, Urgency: 3]
+Tick: 88 REQUEST ARRIVED: ID 31 at Loc 43 [MEDICAL, Urgency: 1]
+Tick: 88 Robot 3 travelling (Dist: 1, Battery left: 43)
+Tick: 88 Robot 4 fully charged 120/120 Available
+Tick: 88 Robot 8 travelling (Dist: 1, Battery left: 63)
+Tick: 88 Robot 11 travelling (Dist: 1, Battery left: 51)
+Tick: 88 Robot 11 arrived at Location 8 Performing Request 28
+Tick: 88 Robot 12 working on Request 25 (Ticks left: 4, Battery: 29)
+Tick: 88 ASSIGNED: Request 30 Robot 1 Route cost: 17
+Tick: 88 ASSIGNED: Request 31 Robot 10 Route cost: 9
+Tick: 89 Robot 1 travelling (Dist: 1, Battery left: 64)
+Tick: 89 Robot 3 travelling (Dist: 1, Battery left: 42)
+Tick: 89 Robot 8 travelling (Dist: 1, Battery left: 62)
+Tick: 89 Robot 10 travelling (Dist: 1, Battery left: 64)
+Tick: 89 Robot 11 working on Request 28 (Ticks left: 4, Battery: 49)
+Tick: 89 Robot 12 working on Request 25 (Ticks left: 3, Battery: 27)
+Tick: 90 Event: Connection 3 UNBLOCKED
+Tick: 90 Robot 1 travelling (Dist: 1, Battery left: 63)
+Tick: 90 Robot 3 travelling (Dist: 1, Battery left: 41)
+Tick: 90 Robot 8 travelling (Dist: 1, Battery left: 61)
+Tick: 90 Robot 8 arrived at Location 54 Performing Request 29
+Tick: 90 Robot 10 travelling (Dist: 1, Battery left: 63)
+Tick: 90 Robot 11 working on Request 28 (Ticks left: 3, Battery: 47)
+Tick: 90 Robot 12 working on Request 25 (Ticks left: 2, Battery: 25)
+Tick: 91 REQUEST ARRIVED: ID 32 at Loc 45 [SEARCH, Urgency: 2]
+Tick: 91 Robot 1 travelling (Dist: 1, Battery left: 62)
+Tick: 91 Robot 3 travelling (Dist: 1, Battery left: 40)
+Tick: 91 Robot 8 working on Request 29 (Ticks left: 7, Battery: 59)
+Tick: 91 Robot 10 travelling (Dist: 1, Battery left: 62)
+Tick: 91 Robot 11 working on Request 28 (Ticks left: 2, Battery: 45)
+Tick: 91 Robot 12 working on Request 25 (Ticks left: 1, Battery: 23)
+Tick: 91 Completed: Robot 12 finished Request 25 Response time: 28 ticks
+Tick: 91 ASSIGNED: Request 32 Robot 9 Route cost: 4
+Tick: 91 Low Battery: Robot 12 23/110 heading to Station 34
+Tick: 92 REQUEST ARRIVED: ID 33 at Loc 30 [FIRE, Urgency: 4]
+Tick: 92 Robot 1 travelling (Dist: 1, Battery left: 61)
+Tick: 92 Robot 3 travelling (Dist: 1, Battery left: 39)
+Tick: 92 Robot 8 working on Request 29 (Ticks left: 6, Battery: 57)
+Tick: 92 Robot 9 travelling (Dist: 1, Battery left: 52)
+Tick: 92 Robot 10 travelling (Dist: 1, Battery left: 61)
+Tick: 92 Robot 11 working on Request 28 (Ticks left: 1, Battery: 43)
+Tick: 92 Completed: Robot 11 finished Request 28 Response time: 12 ticks
+Tick: 92 Robot 12 returning to Station 34 Dist: 1, Battery left: 22
+Tick: 92 ASSIGNED: Request 33 Robot 4 Route cost: 10
+Tick: 93 REQUEST ARRIVED: ID 34 at Loc 30 [SUPPLY, Urgency: 1]
+Tick: 93 Robot 1 travelling (Dist: 1, Battery left: 60)
+Tick: 93 Robot 3 travelling (Dist: 1, Battery left: 38)
+Tick: 93 Robot 4 travelling (Dist: 1, Battery left: 119)
+Tick: 93 Robot 8 working on Request 29 (Ticks left: 5, Battery: 55)
+Tick: 93 Robot 9 travelling (Dist: 1, Battery left: 51)
+Tick: 93 Robot 10 travelling (Dist: 1, Battery left: 60)
+Tick: 93 Robot 12 returning to Station 34 Dist: 1, Battery left: 21
+Tick: 93 ASSIGNED: Request 34 Robot 11 Route cost: 12
+Tick: 94 Robot 1 travelling (Dist: 1, Battery left: 59)
+Tick: 94 Robot 3 travelling (Dist: 1, Battery left: 37)
+Tick: 94 Robot 4 travelling (Dist: 1, Battery left: 118)
+Tick: 94 Robot 8 working on Request 29 (Ticks left: 4, Battery: 53)
+Tick: 94 Robot 9 travelling (Dist: 1, Battery left: 50)
+Tick: 94 Robot 10 travelling (Dist: 1, Battery left: 59)
+Tick: 94 Robot 11 travelling (Dist: 1, Battery left: 42)
+Tick: 94 Robot 12 returning to Station 34 Dist: 1, Battery left: 20
+Tick: 95 Robot 1 travelling (Dist: 1, Battery left: 58)
+Tick: 95 Robot 3 travelling (Dist: 1, Battery left: 36)
+Tick: 95 Robot 4 travelling (Dist: 1, Battery left: 117)
+Tick: 95 Robot 8 working on Request 29 (Ticks left: 3, Battery: 51)
+Tick: 95 Robot 9 travelling (Dist: 1, Battery left: 49)
+Tick: 95 Robot 9 arrived at Location 45 Performing Request 32
+Tick: 95 Robot 10 travelling (Dist: 1, Battery left: 58)
+Tick: 95 Robot 11 travelling (Dist: 1, Battery left: 41)
+Tick: 95 Robot 12 returning to Station 34 Dist: 1, Battery left: 19
+Tick: 96 REQUEST ARRIVED: ID 35 at Loc 9 [MEDICAL, Urgency: 4]
+Tick: 96 Robot 1 travelling (Dist: 1, Battery left: 57)
+Tick: 96 Robot 3 travelling (Dist: 1, Battery left: 35)
+Tick: 96 Robot 4 travelling (Dist: 1, Battery left: 116)
+Tick: 96 Robot 8 working on Request 29 (Ticks left: 2, Battery: 49)
+Tick: 96 Robot 9 working on Request 32 (Ticks left: 8, Battery: 47)
+Tick: 96 Robot 10 travelling (Dist: 1, Battery left: 57)
+Tick: 96 Robot 11 travelling (Dist: 1, Battery left: 40)
+Tick: 96 Robot 12 returning to Station 34 Dist: 1, Battery left: 18
+Tick: 97 Robot 1 travelling (Dist: 1, Battery left: 56)
+Tick: 97 Robot 3 travelling (Dist: 1, Battery left: 34)
+Tick: 97 Robot 4 travelling (Dist: 1, Battery left: 115)
+Tick: 97 Robot 8 working on Request 29 (Ticks left: 1, Battery: 47)
+Tick: 97 Completed: Robot 8 finished Request 29 Response time: 15 ticks
+Tick: 97 Robot 9 working on Request 32 (Ticks left: 7, Battery: 45)
+Tick: 97 Robot 10 travelling (Dist: 1, Battery left: 56)
+Tick: 97 Robot 10 arrived at Location 43 Performing Request 31
+Tick: 97 Robot 11 travelling (Dist: 1, Battery left: 39)
+Tick: 97 Robot 12 returning to Station 34 Dist: 1, Battery left: 17
+Tick: 98 Robot 1 travelling (Dist: 1, Battery left: 55)
+Tick: 98 Robot 3 travelling (Dist: 1, Battery left: 33)
+Tick: 98 Robot 4 travelling (Dist: 1, Battery left: 114)
+Tick: 98 Robot 9 working on Request 32 (Ticks left: 6, Battery: 43)
+Tick: 98 Robot 10 working on Request 31 (Ticks left: 6, Battery: 54)
+Tick: 98 Robot 11 travelling (Dist: 1, Battery left: 38)
+Tick: 98 Robot 12 returning to Station 34 Dist: 1, Battery left: 16
+Tick: 99 Robot 1 travelling (Dist: 1, Battery left: 54)
+Tick: 99 Robot 3 travelling (Dist: 1, Battery left: 32)
+Tick: 99 Robot 4 travelling (Dist: 1, Battery left: 113)
+Tick: 99 Robot 9 working on Request 32 (Ticks left: 5, Battery: 41)
+Tick: 99 Robot 10 working on Request 31 (Ticks left: 5, Battery: 52)
+Tick: 99 Robot 11 travelling (Dist: 1, Battery left: 37)
+Tick: 99 Robot 12 returning to Station 34 Dist: 1, Battery left: 15
+Tick: 100 Event: Station 19 UP
+Tick: 100 Robot 1 travelling (Dist: 1, Battery left: 53)
+Tick: 100 Robot 3 travelling (Dist: 1, Battery left: 31)
+Tick: 100 Robot 4 travelling (Dist: 1, Battery left: 112)
+Tick: 100 Robot 9 working on Request 32 (Ticks left: 4, Battery: 39)
+Tick: 100 Robot 10 working on Request 31 (Ticks left: 4, Battery: 50)
+Tick: 100 Robot 11 travelling (Dist: 1, Battery left: 36)
+Tick: 100 Robot 12 returning to Station 34 Dist: 1, Battery left: 14
+Tick: 101 Robot 1 travelling (Dist: 1, Battery left: 52)
+Tick: 101 Robot 3 travelling (Dist: 1, Battery left: 30)
+Tick: 101 Robot 4 travelling (Dist: 1, Battery left: 111)
+Tick: 101 Robot 9 working on Request 32 (Ticks left: 3, Battery: 37)
+Tick: 101 Robot 10 working on Request 31 (Ticks left: 3, Battery: 48)
+Tick: 101 Robot 11 travelling (Dist: 1, Battery left: 35)
+Tick: 101 Robot 12 returning to Station 34 Dist: 1, Battery left: 13
+Tick: 102 Robot 1 travelling (Dist: 1, Battery left: 51)
+Tick: 102 Robot 3 travelling (Dist: 1, Battery left: 29)
+Tick: 102 Robot 3 arrived at Location 7 Performing Request 9
+Tick: 102 Robot 4 travelling (Dist: 1, Battery left: 110)
+Tick: 102 Robot 4 arrived at Location 30 Performing Request 33
+Tick: 102 Robot 9 working on Request 32 (Ticks left: 2, Battery: 35)
+Tick: 102 Robot 10 working on Request 31 (Ticks left: 2, Battery: 46)
+Tick: 102 Robot 11 travelling (Dist: 1, Battery left: 34)
+Tick: 102 Robot 12 returning to Station 34 Dist: 1, Battery left: 12
+Tick: 103 REQUEST ARRIVED: ID 36 at Loc 26 [MEDICAL, Urgency: 3]
+Tick: 103 Robot 1 travelling (Dist: 1, Battery left: 50)
+Tick: 103 Robot 3 working on Request 9 (Ticks left: 3, Battery: 27)
+Tick: 103 Robot 4 working on Request 33 (Ticks left: 6, Battery: 108)
+Tick: 103 Robot 9 working on Request 32 (Ticks left: 1, Battery: 33)
+Tick: 103 Completed: Robot 9 finished Request 32 Response time: 12 ticks
+Tick: 103 Robot 10 working on Request 31 (Ticks left: 1, Battery: 44)
+Tick: 103 Completed: Robot 10 finished Request 31 Response time: 15 ticks
+Tick: 103 Robot 11 travelling (Dist: 1, Battery left: 33)
+Tick: 103 Robot 12 returning to Station 34 Dist: 1, Battery left: 11
+Tick: 103 Robot 12 reached Station 34 Recharging
+Tick: 104 Robot 1 travelling (Dist: 1, Battery left: 49)
+Tick: 104 Robot 3 working on Request 9 (Ticks left: 2, Battery: 25)
+Tick: 104 Robot 4 working on Request 33 (Ticks left: 5, Battery: 106)
+Tick: 104 Robot 11 travelling (Dist: 1, Battery left: 32)
+Tick: 105 REQUEST ARRIVED: ID 37 at Loc 21 [SEARCH, Urgency: 2]
+Tick: 105 Robot 1 travelling (Dist: 1, Battery left: 48)
+Tick: 105 Robot 1 arrived at Location 11 Performing Request 30
+Tick: 105 Robot 3 working on Request 9 (Ticks left: 1, Battery: 23)
+Tick: 105 Completed: Robot 3 finished Request 9 Response time: 95 ticks
+Tick: 105 Robot 4 working on Request 33 (Ticks left: 4, Battery: 104)
+Tick: 105 Robot 11 travelling (Dist: 1, Battery left: 31)
+Tick: 105 Robot 11 arrived at Location 30 Performing Request 34
+Tick: 105 Low Battery: Robot 3 23/100 heading to Station 6
+Tick: 105 ASSIGNED: Request 37 Robot 8 Route cost: 19
+Tick: 106 REQUEST ARRIVED: ID 38 at Loc 39 [SUPPLY, Urgency: 5]
+Tick: 106 Robot 1 working on Request 30 (Ticks left: 5, Battery: 46)
+Tick: 106 Robot 3 returning to Station 6 Dist: 1, Battery left: 22
+Tick: 106 Robot 4 working on Request 33 (Ticks left: 3, Battery: 102)
+Tick: 106 Robot 8 travelling (Dist: 1, Battery left: 46)
+Tick: 106 Robot 11 working on Request 34 (Ticks left: 2, Battery: 29)
+Tick: 106 ASSIGNED: Request 38 Robot 7 Route cost: 9
+Tick: 107 Robot 1 working on Request 30 (Ticks left: 4, Battery: 44)
+Tick: 107 Robot 3 returning to Station 6 Dist: 1, Battery left: 21
+Tick: 107 Robot 4 working on Request 33 (Ticks left: 2, Battery: 100)
+Tick: 107 Robot 7 travelling (Dist: 1, Battery left: 109)
+Tick: 107 Robot 8 travelling (Dist: 1, Battery left: 45)
+Tick: 107 Robot 11 working on Request 34 (Ticks left: 1, Battery: 27)
+Tick: 107 Completed: Robot 11 finished Request 34 Response time: 14 ticks
+Tick: 107 Low Battery: Robot 11 27/110 heading to Station 16
+Tick: 108 Robot 1 working on Request 30 (Ticks left: 3, Battery: 42)
+Tick: 108 Robot 3 returning to Station 6 Dist: 1, Battery left: 20
+Tick: 108 Robot 4 working on Request 33 (Ticks left: 1, Battery: 98)
+Tick: 108 Completed: Robot 4 finished Request 33 Response time: 16 ticks
+Tick: 108 Robot 7 travelling (Dist: 1, Battery left: 108)
+Tick: 108 Robot 8 travelling (Dist: 1, Battery left: 44)
+Tick: 108 Robot 11 returning to Station 16 Dist: 1, Battery left: 26
+Tick: 109 Robot 1 working on Request 30 (Ticks left: 2, Battery: 40)
+Tick: 109 Robot 3 returning to Station 6 Dist: 1, Battery left: 19
+Tick: 109 Robot 7 travelling (Dist: 1, Battery left: 107)
+Tick: 109 Robot 8 travelling (Dist: 1, Battery left: 43)
+Tick: 109 Robot 11 returning to Station 16 Dist: 1, Battery left: 25
+Tick: 110 Event: Connection 109 BLOCKED
+Tick: 110 Robot 1 working on Request 30 (Ticks left: 1, Battery: 38)
+Tick: 110 Completed: Robot 1 finished Request 30 Response time: 22 ticks
+Tick: 110 Robot 3 returning to Station 6 Dist: 1, Battery left: 18
+Tick: 110 Robot 7 travelling (Dist: 1, Battery left: 106)
+Tick: 110 Robot 8 travelling (Dist: 1, Battery left: 42)
+Tick: 110 Robot 11 returning to Station 16 Dist: 1, Battery left: 24
+Tick: 110 ASSIGNED: Request 35 Robot 1 Route cost: 17
+Tick: 111 Robot 1 travelling (Dist: 1, Battery left: 37)
+Tick: 111 Robot 3 returning to Station 6 Dist: 1, Battery left: 17
+Tick: 111 Robot 7 travelling (Dist: 1, Battery left: 105)
+Tick: 111 Robot 8 travelling (Dist: 1, Battery left: 41)
+Tick: 111 Robot 11 returning to Station 16 Dist: 1, Battery left: 23
+Tick: 112 Robot 1 travelling (Dist: 1, Battery left: 36)
+Tick: 112 Robot 3 returning to Station 6 Dist: 1, Battery left: 16
+Tick: 112 Robot 3 reached Station 6 Recharging
+Tick: 112 Robot 7 travelling (Dist: 1, Battery left: 104)
+Tick: 112 Robot 8 travelling (Dist: 1, Battery left: 40)
+Tick: 112 Robot 11 returning to Station 16 Dist: 1, Battery left: 22
+Tick: 112 Robot 11 reached Station 16 Recharging
+Tick: 113 Robot 1 travelling (Dist: 1, Battery left: 35)
+Tick: 113 Robot 7 travelling (Dist: 1, Battery left: 103)
+Tick: 113 Robot 8 travelling (Dist: 1, Battery left: 39)
+Tick: 114 Robot 1 travelling (Dist: 1, Battery left: 34)
+Tick: 114 Robot 7 travelling (Dist: 1, Battery left: 102)
+Tick: 114 Robot 8 travelling (Dist: 1, Battery left: 38)
+Tick: 115 Robot 1 travelling (Dist: 1, Battery left: 33)
+Tick: 115 Robot 7 travelling (Dist: 1, Battery left: 101)
+Tick: 115 Robot 7 arrived at Location 39 Performing Request 38
+Tick: 115 Robot 8 travelling (Dist: 1, Battery left: 37)
+Tick: 116 Robot 1 travelling (Dist: 1, Battery left: 32)
+Tick: 116 Robot 7 working on Request 38 (Ticks left: 6, Battery: 99)
+Tick: 116 Robot 8 travelling (Dist: 1, Battery left: 36)
+Tick: 117 Robot 1 travelling (Dist: 1, Battery left: 31)
+Tick: 117 Robot 7 working on Request 38 (Ticks left: 5, Battery: 97)
+Tick: 117 Robot 8 travelling (Dist: 1, Battery left: 35)
+Tick: 118 REQUEST ARRIVED: ID 39 at Loc 28 [MEDICAL, Urgency: 3]
+Tick: 118 REQUEST ARRIVED: ID 40 at Loc 43 [SEARCH, Urgency: 4]
+Tick: 118 Robot 1 travelling (Dist: 1, Battery left: 30)
+Tick: 118 Robot 7 working on Request 38 (Ticks left: 4, Battery: 95)
+Tick: 118 Robot 8 travelling (Dist: 1, Battery left: 34)
+Tick: 118 ASSIGNED: Request 40 Robot 10 Route cost: 0
+Tick: 119 Robot 1 travelling (Dist: 1, Battery left: 29)
+Tick: 119 Robot 7 working on Request 38 (Ticks left: 3, Battery: 93)
+Tick: 119 Robot 8 travelling (Dist: 1, Battery left: 33)
+Tick: 119 Robot 10 already at Loc 43 -> PERFORMING Request 40
+Tick: 120 Event: Robot 2 came online
+Tick: 120 Robot 1 travelling (Dist: 1, Battery left: 28)
+Tick: 120 Robot 7 working on Request 38 (Ticks left: 2, Battery: 91)
+Tick: 120 Robot 8 travelling (Dist: 1, Battery left: 32)
+Tick: 120 Robot 10 working on Request 40 (Ticks left: 4, Battery: 42)
+Tick: 120 ASSIGNED: Request 36 Robot 2 Route cost: 5
+Tick: 121 REQUEST ARRIVED: ID 41 at Loc 17 [MEDICAL, Urgency: 2]
+Tick: 121 Robot 1 travelling (Dist: 1, Battery left: 27)
+Tick: 121 Robot 2 travelling (Dist: 1, Battery left: 49)
+Tick: 121 Robot 7 working on Request 38 (Ticks left: 1, Battery: 89)
+Tick: 121 Completed: Robot 7 finished Request 38 Response time: 15 ticks
+Tick: 121 Robot 8 travelling (Dist: 1, Battery left: 31)
+Tick: 121 Robot 10 working on Request 40 (Ticks left: 3, Battery: 40)
+Tick: 122 REQUEST ARRIVED: ID 42 at Loc 41 [SUPPLY, Urgency: 2]
+Tick: 122 Robot 1 travelling (Dist: 1, Battery left: 26)
+Tick: 122 Robot 2 travelling (Dist: 1, Battery left: 48)
+Tick: 122 Robot 8 travelling (Dist: 1, Battery left: 30)
+Tick: 122 Robot 10 working on Request 40 (Ticks left: 2, Battery: 38)
+Tick: 122 ASSIGNED: Request 42 Robot 7 Route cost: 7
+Tick: 123 Robot 1 travelling (Dist: 1, Battery left: 25)
+Tick: 123 Robot 2 travelling (Dist: 1, Battery left: 47)
+Tick: 123 Robot 7 travelling (Dist: 1, Battery left: 88)
+Tick: 123 Robot 8 travelling (Dist: 1, Battery left: 29)
+Tick: 123 Robot 10 working on Request 40 (Ticks left: 1, Battery: 36)
+Tick: 123 Completed: Robot 10 finished Request 40 Response time: 5 ticks
+Tick: 123 Robot 12 fully charged 110/110 Available
+Tick: 123 Low Battery: Robot 10 36/110 heading to Station 36
+Tick: 123 ASSIGNED: Request 39 Robot 12 Route cost: 11
+Tick: 124 Robot 1 travelling (Dist: 1, Battery left: 24)
+Tick: 124 Robot 2 travelling (Dist: 1, Battery left: 46)
+Tick: 124 Robot 7 travelling (Dist: 1, Battery left: 87)
+Tick: 124 Robot 8 travelling (Dist: 1, Battery left: 28)
+Tick: 124 Robot 8 arrived at Location 21 Performing Request 37
+Tick: 124 Robot 10 returning to Station 36 Dist: 1, Battery left: 35
+Tick: 124 Robot 12 travelling (Dist: 1, Battery left: 109)
+Tick: 125 Event: Station 46 DOWN
+Tick: 125 REQUEST ARRIVED: ID 43 at Loc 30 [MEDICAL, Urgency: 3]
+Tick: 125 Robot 1 travelling (Dist: 1, Battery left: 23)
+Tick: 125 Robot 2 travelling (Dist: 1, Battery left: 45)
+Tick: 125 Robot 2 arrived at Location 26 Performing Request 36
+Tick: 125 Robot 7 travelling (Dist: 1, Battery left: 86)
+Tick: 125 Robot 8 working on Request 37 (Ticks left: 4, Battery: 26)
+Tick: 125 Robot 10 returning to Station 36 Dist: 1, Battery left: 34
+Tick: 125 Robot 12 travelling (Dist: 1, Battery left: 108)
+Tick: 126 Robot 1 travelling (Dist: 1, Battery left: 22)
+Tick: 126 Robot 2 working on Request 36 (Ticks left: 8, Battery: 43)
+Tick: 126 Robot 7 travelling (Dist: 1, Battery left: 85)
+Tick: 126 Robot 8 working on Request 37 (Ticks left: 3, Battery: 24)
+Tick: 126 Robot 10 returning to Station 36 Dist: 1, Battery left: 33
+Tick: 126 Robot 12 travelling (Dist: 1, Battery left: 107)
+Tick: 127 Robot 1 travelling (Dist: 1, Battery left: 21)
+Tick: 127 Robot 1 arrived at Location 9 Performing Request 35
+Tick: 127 Robot 2 working on Request 36 (Ticks left: 7, Battery: 41)
+Tick: 127 Robot 7 travelling (Dist: 1, Battery left: 84)
+Tick: 127 Robot 8 working on Request 37 (Ticks left: 2, Battery: 22)
+Tick: 127 Robot 10 returning to Station 36 Dist: 1, Battery left: 32
+Tick: 127 Robot 12 travelling (Dist: 1, Battery left: 106)
+Tick: 128 Robot 1 working on Request 35 (Ticks left: 8, Battery: 19)
+Tick: 128 Robot 2 working on Request 36 (Ticks left: 6, Battery: 39)
+Tick: 128 Robot 7 travelling (Dist: 1, Battery left: 83)
+Tick: 128 Robot 8 working on Request 37 (Ticks left: 1, Battery: 20)
+Tick: 128 Completed: Robot 8 finished Request 37 Response time: 23 ticks
+Tick: 128 Robot 10 returning to Station 36 Dist: 1, Battery left: 31
+Tick: 128 Robot 12 travelling (Dist: 1, Battery left: 105)
+Tick: 128 Low Battery: Robot 8 20/90 heading to Station 19
+Tick: 129 Robot 1 working on Request 35 (Ticks left: 7, Battery: 17)
+Tick: 129 Robot 2 working on Request 36 (Ticks left: 5, Battery: 37)
+Tick: 129 Robot 3 fully charged 100/100 Available
+Tick: 129 Robot 7 travelling (Dist: 1, Battery left: 82)
+Tick: 129 Robot 7 arrived at Location 41 Performing Request 42
+Tick: 129 Robot 8 returning to Station 19 Dist: 1, Battery left: 19
+Tick: 129 Robot 10 returning to Station 36 Dist: 1, Battery left: 30
+Tick: 129 Robot 12 travelling (Dist: 1, Battery left: 104)
+Tick: 129 ASSIGNED: Request 43 Robot 3 Route cost: 27
+Tick: 130 Event: Connection 28 UNBLOCKED
+Tick: 130 Robot 1 working on Request 35 (Ticks left: 6, Battery: 15)
+Tick: 130 Robot 2 working on Request 36 (Ticks left: 4, Battery: 35)
+Tick: 130 Robot 3 travelling (Dist: 1, Battery left: 99)
+Tick: 130 Robot 7 working on Request 42 (Ticks left: 8, Battery: 80)
+Tick: 130 Robot 8 returning to Station 19 Dist: 1, Battery left: 18
+Tick: 130 Robot 10 returning to Station 36 Dist: 1, Battery left: 29
+Tick: 130 Robot 11 fully charged 110/110 Available
+Tick: 130 Robot 12 travelling (Dist: 1, Battery left: 103)
+Tick: 130 ASSIGNED: Request 41 Robot 11 Route cost: 2
+Tick: 131 REQUEST ARRIVED: ID 44 at Loc 52 [SEARCH, Urgency: 4]
+Tick: 131 Robot 1 working on Request 35 (Ticks left: 5, Battery: 13)
+Tick: 131 Robot 2 working on Request 36 (Ticks left: 3, Battery: 33)
+Tick: 131 Robot 3 travelling (Dist: 1, Battery left: 98)
+Tick: 131 Robot 7 working on Request 42 (Ticks left: 7, Battery: 78)
+Tick: 131 Robot 8 returning to Station 19 Dist: 1, Battery left: 17
+Tick: 131 Robot 10 returning to Station 36 Dist: 1, Battery left: 28
+Tick: 131 Robot 11 travelling (Dist: 1, Battery left: 109)
+Tick: 131 Robot 12 travelling (Dist: 1, Battery left: 102)
+Tick: 131 ASSIGNED: Request 44 Robot 9 Route cost: 6
+Tick: 132 REQUEST ARRIVED: ID 45 at Loc 14 [SUPPLY, Urgency: 4]
+Tick: 132 Robot 1 working on Request 35 (Ticks left: 4, Battery: 11)
+Tick: 132 Robot 2 working on Request 36 (Ticks left: 2, Battery: 31)
+Tick: 132 Robot 3 travelling (Dist: 1, Battery left: 97)
+Tick: 132 Robot 7 working on Request 42 (Ticks left: 6, Battery: 76)
+Tick: 132 Robot 8 returning to Station 19 Dist: 1, Battery left: 16
+Tick: 132 Robot 9 travelling (Dist: 1, Battery left: 32)
+Tick: 132 Robot 10 returning to Station 36 Dist: 1, Battery left: 27
+Tick: 132 Robot 10 reached Station 36 Recharging
+Tick: 132 Robot 11 travelling (Dist: 1, Battery left: 108)
+Tick: 132 Robot 11 arrived at Location 17 Performing Request 41
+Tick: 132 Robot 12 travelling (Dist: 1, Battery left: 101)
+Tick: 132 ASSIGNED: Request 45 Robot 6 Route cost: 27
+Tick: 133 Robot 1 working on Request 35 (Ticks left: 3, Battery: 9)
+Tick: 133 Robot 2 working on Request 36 (Ticks left: 1, Battery: 29)
+Tick: 133 Completed: Robot 2 finished Request 36 Response time: 30 ticks
+Tick: 133 Robot 3 travelling (Dist: 1, Battery left: 96)
+Tick: 133 Robot 6 travelling (Dist: 1, Battery left: 97)
+Tick: 133 Robot 7 working on Request 42 (Ticks left: 5, Battery: 74)
+Tick: 133 Robot 8 returning to Station 19 Dist: 1, Battery left: 15
+Tick: 133 Robot 9 travelling (Dist: 1, Battery left: 31)
+Tick: 133 Robot 11 working on Request 41 (Ticks left: 8, Battery: 106)
+Tick: 133 Robot 12 travelling (Dist: 1, Battery left: 100)
+Tick: 133 Low Battery: Robot 2 29/100 heading to Station 19
+Tick: 134 REQUEST ARRIVED: ID 46 at Loc 50 [SEARCH, Urgency: 2]
+Tick: 134 REQUEST ARRIVED: ID 47 at Loc 24 [SUPPLY, Urgency: 3]
+Tick: 134 Robot 1 working on Request 35 (Ticks left: 2, Battery: 7)
+Tick: 134 Robot 2 returning to Station 19 Dist: 1, Battery left: 28
+Tick: 134 Robot 2 reached Station 19 Recharging
+Tick: 134 Robot 3 travelling (Dist: 1, Battery left: 95)
+Tick: 134 Robot 6 travelling (Dist: 1, Battery left: 96)
+Tick: 134 Robot 7 working on Request 42 (Ticks left: 4, Battery: 72)
+Tick: 134 Robot 8 returning to Station 19 Dist: 1, Battery left: 14
+Tick: 134 Robot 9 travelling (Dist: 1, Battery left: 30)
+Tick: 134 Robot 11 working on Request 41 (Ticks left: 7, Battery: 104)
+Tick: 134 Robot 12 travelling (Dist: 1, Battery left: 99)
+Tick: 134 Robot 12 arrived at Location 28 Performing Request 39
+Tick: 135 Robot 1 working on Request 35 (Ticks left: 1, Battery: 5)
+Tick: 135 Completed: Robot 1 finished Request 35 Response time: 39 ticks
+Tick: 135 Robot 3 travelling (Dist: 1, Battery left: 94)
+Tick: 135 Robot 6 travelling (Dist: 1, Battery left: 95)
+Tick: 135 Robot 7 working on Request 42 (Ticks left: 3, Battery: 70)
+Tick: 135 Robot 8 returning to Station 19 Dist: 1, Battery left: 13
+Tick: 135 Robot 9 travelling (Dist: 1, Battery left: 29)
+Tick: 135 Robot 11 working on Request 41 (Ticks left: 6, Battery: 102)
+Tick: 135 Robot 12 working on Request 39 (Ticks left: 7, Battery: 97)
+Tick: 135 Low Battery: Robot 1 5/100 heading to Station 16
+Tick: 136 Robot 1 returning to Station 16 Dist: 1, Battery left: 4
+Tick: 136 Robot 3 travelling (Dist: 1, Battery left: 93)
+Tick: 136 Robot 6 travelling (Dist: 1, Battery left: 94)
+Tick: 136 Robot 7 working on Request 42 (Ticks left: 2, Battery: 68)
+Tick: 136 Robot 8 returning to Station 19 Dist: 1, Battery left: 12
+Tick: 136 Robot 9 travelling (Dist: 1, Battery left: 28)
+Tick: 136 Robot 11 working on Request 41 (Ticks left: 5, Battery: 100)
+Tick: 136 Robot 12 working on Request 39 (Ticks left: 6, Battery: 95)
+Tick: 137 Robot 1 returning to Station 16 Dist: 1, Battery left: 3
+Tick: 137 Robot 1 reached Station 16 Recharging
+Tick: 137 Robot 3 travelling (Dist: 1, Battery left: 92)
+Tick: 137 Robot 6 travelling (Dist: 1, Battery left: 93)
+Tick: 137 Robot 7 working on Request 42 (Ticks left: 1, Battery: 66)
+Tick: 137 Completed: Robot 7 finished Request 42 Response time: 15 ticks
+Tick: 137 Robot 8 returning to Station 19 Dist: 1, Battery left: 11
+Tick: 137 Robot 9 travelling (Dist: 1, Battery left: 27)
+Tick: 137 Robot 9 arrived at Location 52 Performing Request 44
+Tick: 137 Robot 11 working on Request 41 (Ticks left: 4, Battery: 98)
+Tick: 137 Robot 12 working on Request 39 (Ticks left: 5, Battery: 93)
+Tick: 137 ASSIGNED: Request 47 Robot 7 Route cost: 15
+Tick: 138 Robot 3 travelling (Dist: 1, Battery left: 91)
+Tick: 138 Robot 6 travelling (Dist: 1, Battery left: 92)
+Tick: 138 Robot 7 travelling (Dist: 1, Battery left: 65)
+Tick: 138 Robot 8 returning to Station 19 Dist: 1, Battery left: 10
+Tick: 138 Robot 8 reached Station 19 Recharging
+Tick: 138 Robot 9 working on Request 44 (Ticks left: 3, Battery: 25)
+Tick: 138 Robot 11 working on Request 41 (Ticks left: 3, Battery: 96)
+Tick: 138 Robot 12 working on Request 39 (Ticks left: 4, Battery: 91)
+Tick: 139 Robot 3 travelling (Dist: 1, Battery left: 90)
+Tick: 139 Robot 6 travelling (Dist: 1, Battery left: 91)
+Tick: 139 Robot 7 travelling (Dist: 1, Battery left: 64)
+Tick: 139 Robot 9 working on Request 44 (Ticks left: 2, Battery: 23)
+Tick: 139 Robot 11 working on Request 41 (Ticks left: 2, Battery: 94)
+Tick: 139 Robot 12 working on Request 39 (Ticks left: 3, Battery: 89)
+Tick: 140 Event: Robot 7 went offline
+Tick: 140 Robot 3 travelling (Dist: 1, Battery left: 89)
+Tick: 140 Robot 6 travelling (Dist: 1, Battery left: 90)
+Tick: 140 Robot 9 working on Request 44 (Ticks left: 1, Battery: 21)
+Tick: 140 Completed: Robot 9 finished Request 44 Response time: 9 ticks
+Tick: 140 Robot 11 working on Request 41 (Ticks left: 1, Battery: 92)
+Tick: 140 Completed: Robot 11 finished Request 41 Response time: 19 ticks
+Tick: 140 Robot 12 working on Request 39 (Ticks left: 2, Battery: 87)
+Tick: 140 Low Battery: Robot 9 21/90 heading to Station 51
+Tick: 140 ASSIGNED: Request 47 Robot 11 Route cost: 3
+Tick: 141 REQUEST ARRIVED: ID 48 at Loc 11 [FIRE, Urgency: 3]
+Tick: 141 Robot 3 travelling (Dist: 1, Battery left: 88)
+Tick: 141 Robot 6 travelling (Dist: 1, Battery left: 89)
+Tick: 141 Robot 9 returning to Station 51 Dist: 1, Battery left: 20
+Tick: 141 Robot 11 travelling (Dist: 1, Battery left: 91)
+Tick: 141 Robot 12 working on Request 39 (Ticks left: 1, Battery: 85)
+Tick: 141 Completed: Robot 12 finished Request 39 Response time: 23 ticks
+Tick: 141 ASSIGNED: Request 48 Robot 4 Route cost: 19
+Tick: 141 ASSIGNED: Request 46 Robot 12 Route cost: 37
+Tick: 142 REQUEST ARRIVED: ID 49 at Loc 40 [FIRE, Urgency: 3]
+Tick: 142 Robot 3 travelling (Dist: 1, Battery left: 87)
+Tick: 142 Robot 4 travelling (Dist: 1, Battery left: 97)
+Tick: 142 Robot 6 travelling (Dist: 1, Battery left: 88)
+Tick: 142 Robot 9 returning to Station 51 Dist: 1, Battery left: 19
+Tick: 142 Robot 11 travelling (Dist: 1, Battery left: 90)
+Tick: 142 Robot 12 travelling (Dist: 1, Battery left: 84)
+Tick: 142 ASSIGNED: Request 49 Robot 5 Route cost: 7
+Tick: 143 Robot 3 travelling (Dist: 1, Battery left: 86)
+Tick: 143 Robot 4 travelling (Dist: 1, Battery left: 96)
+Tick: 143 Robot 5 travelling (Dist: 1, Battery left: 84)
+Tick: 143 Robot 6 travelling (Dist: 1, Battery left: 87)
+Tick: 143 Robot 9 returning to Station 51 Dist: 1, Battery left: 18
+Tick: 143 Robot 11 travelling (Dist: 1, Battery left: 89)
+Tick: 143 Robot 11 arrived at Location 24 Performing Request 47
+Tick: 143 Robot 12 travelling (Dist: 1, Battery left: 83)
+Tick: 144 REQUEST ARRIVED: ID 50 at Loc 47 [MEDICAL, Urgency: 3]
+Tick: 144 Robot 3 travelling (Dist: 1, Battery left: 85)
+Tick: 144 Robot 4 travelling (Dist: 1, Battery left: 95)
+Tick: 144 Robot 5 travelling (Dist: 1, Battery left: 83)
+Tick: 144 Robot 6 travelling (Dist: 1, Battery left: 86)
+Tick: 144 Robot 9 returning to Station 51 Dist: 1, Battery left: 17
+Tick: 144 Robot 11 working on Request 47 (Ticks left: 8, Battery: 87)
+Tick: 144 Robot 12 travelling (Dist: 1, Battery left: 82)
+Tick: 145 Robot 3 travelling (Dist: 1, Battery left: 84)
+Tick: 145 Robot 4 travelling (Dist: 1, Battery left: 94)
+Tick: 145 Robot 5 travelling (Dist: 1, Battery left: 82)
+Tick: 145 Robot 6 travelling (Dist: 1, Battery left: 85)
+Tick: 145 Robot 9 returning to Station 51 Dist: 1, Battery left: 16
+Tick: 145 Robot 11 working on Request 47 (Ticks left: 7, Battery: 85)
+Tick: 145 Robot 12 travelling (Dist: 1, Battery left: 81)
+Tick: 146 Robot 3 travelling (Dist: 1, Battery left: 83)
+Tick: 146 Robot 4 travelling (Dist: 1, Battery left: 93)
+Tick: 146 Robot 5 travelling (Dist: 1, Battery left: 81)
+Tick: 146 Robot 6 travelling (Dist: 1, Battery left: 84)
+Tick: 146 Robot 9 returning to Station 51 Dist: 1, Battery left: 15
+Tick: 146 Robot 9 reached Station 51 Recharging
+Tick: 146 Robot 11 working on Request 47 (Ticks left: 6, Battery: 83)
+Tick: 146 Robot 12 travelling (Dist: 1, Battery left: 80)
+Tick: 147 Robot 3 travelling (Dist: 1, Battery left: 82)
+Tick: 147 Robot 4 travelling (Dist: 1, Battery left: 92)
+Tick: 147 Robot 5 travelling (Dist: 1, Battery left: 80)
+Tick: 147 Robot 6 travelling (Dist: 1, Battery left: 83)
+Tick: 147 Robot 11 working on Request 47 (Ticks left: 5, Battery: 81)
+Tick: 147 Robot 12 travelling (Dist: 1, Battery left: 79)
+Tick: 148 Robot 3 travelling (Dist: 1, Battery left: 81)
+Tick: 148 Robot 4 travelling (Dist: 1, Battery left: 91)
+Tick: 148 Robot 5 travelling (Dist: 1, Battery left: 79)
+Tick: 148 Robot 6 travelling (Dist: 1, Battery left: 82)
+Tick: 148 Robot 11 working on Request 47 (Ticks left: 4, Battery: 79)
+Tick: 148 Robot 12 travelling (Dist: 1, Battery left: 78)
+Tick: 149 REQUEST ARRIVED: ID 51 at Loc 28 [MEDICAL, Urgency: 2]
+Tick: 149 Robot 2 fully charged 100/100 Available
+Tick: 149 Robot 3 travelling (Dist: 1, Battery left: 80)
+Tick: 149 Robot 4 travelling (Dist: 1, Battery left: 90)
+Tick: 149 Robot 5 travelling (Dist: 1, Battery left: 78)
+Tick: 149 Robot 5 arrived at Location 40 Performing Request 49
+Tick: 149 Robot 6 travelling (Dist: 1, Battery left: 81)
+Tick: 149 Robot 10 fully charged 110/110 Available
+Tick: 149 Robot 11 working on Request 47 (Ticks left: 3, Battery: 77)
+Tick: 149 Robot 12 travelling (Dist: 1, Battery left: 77)
+Tick: 149 ASSIGNED: Request 50 Robot 2 Route cost: 12
+Tick: 149 ASSIGNED: Request 51 Robot 10 Route cost: 23
+Tick: 150 Event: Connection 9 BLOCKED
+Tick: 150 Robot 2 travelling (Dist: 1, Battery left: 99)
+Tick: 150 Robot 3 travelling (Dist: 1, Battery left: 79)
+Tick: 150 Robot 4 travelling (Dist: 1, Battery left: 89)
+Tick: 150 Robot 5 working on Request 49 (Ticks left: 3, Battery: 76)
+Tick: 150 Robot 6 travelling (Dist: 1, Battery left: 80)
+Tick: 150 Robot 10 travelling (Dist: 1, Battery left: 109)
+Tick: 150 Robot 11 working on Request 47 (Ticks left: 2, Battery: 75)
+Tick: 150 Robot 12 travelling (Dist: 1, Battery left: 76)
+Tick: 151 Robot 2 travelling (Dist: 1, Battery left: 98)
+Tick: 151 Robot 3 travelling (Dist: 1, Battery left: 78)
+Tick: 151 Robot 4 travelling (Dist: 1, Battery left: 88)
+Tick: 151 Robot 5 working on Request 49 (Ticks left: 2, Battery: 74)
+Tick: 151 Robot 6 travelling (Dist: 1, Battery left: 79)
+Tick: 151 Robot 10 travelling (Dist: 1, Battery left: 108)
+Tick: 151 Robot 11 working on Request 47 (Ticks left: 1, Battery: 73)
+Tick: 151 Completed: Robot 11 finished Request 47 Response time: 17 ticks
+Tick: 151 Robot 12 travelling (Dist: 1, Battery left: 75)
+Tick: 152 REQUEST ARRIVED: ID 52 at Loc 11 [SEARCH, Urgency: 3]
+Tick: 152 Robot 2 travelling (Dist: 1, Battery left: 97)
+Tick: 152 Robot 3 travelling (Dist: 1, Battery left: 77)
+Tick: 152 Robot 4 travelling (Dist: 1, Battery left: 87)
+Tick: 152 Robot 5 working on Request 49 (Ticks left: 1, Battery: 72)
+Tick: 152 Completed: Robot 5 finished Request 49 Response time: 10 ticks
+Tick: 152 Robot 6 travelling (Dist: 1, Battery left: 78)
+Tick: 152 Robot 10 travelling (Dist: 1, Battery left: 107)
+Tick: 152 Robot 12 travelling (Dist: 1, Battery left: 74)
+Tick: 152 ASSIGNED: Request 52 Robot 11 Route cost: 16
+Tick: 153 Robot 2 travelling (Dist: 1, Battery left: 96)
+Tick: 153 Robot 3 travelling (Dist: 1, Battery left: 76)
+Tick: 153 Robot 4 travelling (Dist: 1, Battery left: 86)
+Tick: 153 Robot 6 travelling (Dist: 1, Battery left: 77)
+Tick: 153 Robot 10 travelling (Dist: 1, Battery left: 106)
+Tick: 153 Robot 11 travelling (Dist: 1, Battery left: 72)
+Tick: 153 Robot 12 travelling (Dist: 1, Battery left: 73)
+Tick: 154 Robot 2 travelling (Dist: 1, Battery left: 95)
+Tick: 154 Robot 3 travelling (Dist: 1, Battery left: 75)
+Tick: 154 Robot 4 travelling (Dist: 1, Battery left: 85)
+Tick: 154 Robot 6 travelling (Dist: 1, Battery left: 76)
+Tick: 154 Robot 8 fully charged 90/90 Available
+Tick: 154 Robot 10 travelling (Dist: 1, Battery left: 105)
+Tick: 154 Robot 11 travelling (Dist: 1, Battery left: 71)
+Tick: 154 Robot 12 travelling (Dist: 1, Battery left: 72)
+Tick: 155 Robot 2 travelling (Dist: 1, Battery left: 94)
+Tick: 155 Robot 3 travelling (Dist: 1, Battery left: 74)
+Tick: 155 Robot 4 travelling (Dist: 1, Battery left: 84)
+Tick: 155 Robot 6 travelling (Dist: 1, Battery left: 75)
+Tick: 155 Robot 10 travelling (Dist: 1, Battery left: 104)
+Tick: 155 Robot 11 travelling (Dist: 1, Battery left: 70)
+Tick: 155 Robot 12 travelling (Dist: 1, Battery left: 71)
+Tick: 156 Robot 2 travelling (Dist: 1, Battery left: 93)
+Tick: 156 Robot 3 travelling (Dist: 1, Battery left: 73)
+Tick: 156 Robot 3 arrived at Location 30 Performing Request 43
+Tick: 156 Robot 4 travelling (Dist: 1, Battery left: 83)
+Tick: 156 Robot 6 travelling (Dist: 1, Battery left: 74)
+Tick: 156 Robot 10 travelling (Dist: 1, Battery left: 103)
+Tick: 156 Robot 11 travelling (Dist: 1, Battery left: 69)
+Tick: 156 Robot 12 travelling (Dist: 1, Battery left: 70)
+Tick: 157 Robot 1 fully charged 100/100 Available
+Tick: 157 Robot 2 travelling (Dist: 1, Battery left: 92)
+Tick: 157 Robot 3 working on Request 43 (Ticks left: 5, Battery: 71)
+Tick: 157 Robot 4 travelling (Dist: 1, Battery left: 82)
+Tick: 157 Robot 6 travelling (Dist: 1, Battery left: 73)
+Tick: 157 Robot 10 travelling (Dist: 1, Battery left: 102)
+Tick: 157 Robot 11 travelling (Dist: 1, Battery left: 68)
+Tick: 157 Robot 12 travelling (Dist: 1, Battery left: 69)
+Tick: 158 Robot 2 travelling (Dist: 1, Battery left: 91)
+Tick: 158 Robot 3 working on Request 43 (Ticks left: 4, Battery: 69)
+Tick: 158 Robot 4 travelling (Dist: 1, Battery left: 81)
+Tick: 158 Robot 6 travelling (Dist: 1, Battery left: 72)
+Tick: 158 Robot 10 travelling (Dist: 1, Battery left: 101)
+Tick: 158 Robot 11 travelling (Dist: 1, Battery left: 67)
+Tick: 158 Robot 12 travelling (Dist: 1, Battery left: 68)
+Tick: 159 Robot 2 travelling (Dist: 1, Battery left: 90)
+Tick: 159 Robot 3 working on Request 43 (Ticks left: 3, Battery: 67)
+Tick: 159 Robot 4 travelling (Dist: 1, Battery left: 80)
+Tick: 159 Robot 6 travelling (Dist: 1, Battery left: 71)
+Tick: 159 Robot 6 arrived at Location 14 Performing Request 45
+Tick: 159 Robot 10 travelling (Dist: 1, Battery left: 100)
+Tick: 159 Robot 11 travelling (Dist: 1, Battery left: 66)
+Tick: 159 Robot 12 travelling (Dist: 1, Battery left: 67)
+Tick: 160 Event: Connection 109 UNBLOCKED
+Tick: 160 Robot 2 travelling (Dist: 1, Battery left: 89)
+Tick: 160 Robot 3 working on Request 43 (Ticks left: 2, Battery: 65)
+Tick: 160 Robot 4 travelling (Dist: 1, Battery left: 79)
+Tick: 160 Robot 4 arrived at Location 11 Performing Request 48
+Tick: 160 Robot 6 working on Request 45 (Ticks left: 7, Battery: 69)
+Tick: 160 Robot 10 travelling (Dist: 1, Battery left: 99)
+Tick: 160 Robot 11 travelling (Dist: 1, Battery left: 65)
+Tick: 160 Robot 12 travelling (Dist: 1, Battery left: 66)
+Tick: 161 REQUEST ARRIVED: ID 53 at Loc 50 [SEARCH, Urgency: 4]
+Tick: 161 REQUEST ARRIVED: ID 54 at Loc 35 [SEARCH, Urgency: 4]
+Tick: 161 REQUEST ARRIVED: ID 55 at Loc 49 [SEARCH, Urgency: 3]
+Tick: 161 Robot 2 travelling (Dist: 1, Battery left: 88)
+Tick: 161 Robot 2 arrived at Location 47 Performing Request 50
+Tick: 161 Robot 3 working on Request 43 (Ticks left: 1, Battery: 63)
+Tick: 161 Completed: Robot 3 finished Request 43 Response time: 36 ticks
+Tick: 161 Robot 4 working on Request 48 (Ticks left: 4, Battery: 77)
+Tick: 161 Robot 6 working on Request 45 (Ticks left: 6, Battery: 67)
+Tick: 161 Robot 9 fully charged 90/90 Available
+Tick: 161 Robot 10 travelling (Dist: 1, Battery left: 98)
+Tick: 161 Robot 11 travelling (Dist: 1, Battery left: 64)
+Tick: 161 Robot 12 travelling (Dist: 1, Battery left: 65)
+Tick: 161 ASSIGNED: Request 54 Robot 8 Route cost: 13
+Tick: 161 ASSIGNED: Request 53 Robot 9 Route cost: 7
+Tick: 162 Robot 2 working on Request 50 (Ticks left: 3, Battery: 86)
+Tick: 162 Robot 4 working on Request 48 (Ticks left: 3, Battery: 75)
+Tick: 162 Robot 6 working on Request 45 (Ticks left: 5, Battery: 65)
+Tick: 162 Robot 8 travelling (Dist: 1, Battery left: 89)
+Tick: 162 Robot 9 travelling (Dist: 1, Battery left: 89)
+Tick: 162 Robot 10 travelling (Dist: 1, Battery left: 97)
+Tick: 162 Robot 11 travelling (Dist: 1, Battery left: 63)
+Tick: 162 Robot 12 travelling (Dist: 1, Battery left: 64)
+Tick: 163 REQUEST ARRIVED: ID 56 at Loc 37 [FIRE, Urgency: 3]
+Tick: 163 Robot 2 working on Request 50 (Ticks left: 2, Battery: 84)
+Tick: 163 Robot 4 working on Request 48 (Ticks left: 2, Battery: 73)
+Tick: 163 Robot 6 working on Request 45 (Ticks left: 4, Battery: 63)
+Tick: 163 Robot 8 travelling (Dist: 1, Battery left: 88)
+Tick: 163 Robot 9 travelling (Dist: 1, Battery left: 88)
+Tick: 163 Robot 10 travelling (Dist: 1, Battery left: 96)
+Tick: 163 Robot 11 travelling (Dist: 1, Battery left: 62)
+Tick: 163 Robot 12 travelling (Dist: 1, Battery left: 63)
+Tick: 163 ASSIGNED: Request 56 Robot 5 Route cost: 10
+Tick: 164 REQUEST ARRIVED: ID 57 at Loc 43 [SUPPLY, Urgency: 5]
+Tick: 164 REQUEST ARRIVED: ID 58 at Loc 20 [MEDICAL, Urgency: 4]
+Tick: 164 Robot 2 working on Request 50 (Ticks left: 1, Battery: 82)
+Tick: 164 Completed: Robot 2 finished Request 50 Response time: 20 ticks
+Tick: 164 Robot 4 working on Request 48 (Ticks left: 1, Battery: 71)
+Tick: 164 Completed: Robot 4 finished Request 48 Response time: 23 ticks
+Tick: 164 Robot 5 travelling (Dist: 1, Battery left: 71)
+Tick: 164 Robot 6 working on Request 45 (Ticks left: 3, Battery: 61)
+Tick: 164 Robot 8 travelling (Dist: 1, Battery left: 87)
+Tick: 164 Robot 9 travelling (Dist: 1, Battery left: 87)
+Tick: 164 Robot 10 travelling (Dist: 1, Battery left: 95)
+Tick: 164 Robot 11 travelling (Dist: 1, Battery left: 61)
+Tick: 164 Robot 12 travelling (Dist: 1, Battery left: 62)
+Tick: 164 ASSIGNED: Request 58 Robot 2 Route cost: 14
+Tick: 165 Robot 2 travelling (Dist: 1, Battery left: 81)
+Tick: 165 Robot 5 travelling (Dist: 1, Battery left: 70)
+Tick: 165 Robot 6 working on Request 45 (Ticks left: 2, Battery: 59)
+Tick: 165 Robot 8 travelling (Dist: 1, Battery left: 86)
+Tick: 165 Robot 9 travelling (Dist: 1, Battery left: 86)
+Tick: 165 Robot 10 travelling (Dist: 1, Battery left: 94)
+Tick: 165 Robot 11 travelling (Dist: 1, Battery left: 60)
+Tick: 165 Robot 12 travelling (Dist: 1, Battery left: 61)
+Tick: 166 Robot 2 travelling (Dist: 1, Battery left: 80)
+Tick: 166 Robot 5 travelling (Dist: 1, Battery left: 69)
+Tick: 166 Robot 6 working on Request 45 (Ticks left: 1, Battery: 57)
+Tick: 166 Completed: Robot 6 finished Request 45 Response time: 34 ticks
+Tick: 166 Robot 8 travelling (Dist: 1, Battery left: 85)
+Tick: 166 Robot 9 travelling (Dist: 1, Battery left: 85)
+Tick: 166 Robot 10 travelling (Dist: 1, Battery left: 93)
+Tick: 166 Robot 11 travelling (Dist: 1, Battery left: 59)
+Tick: 166 Robot 12 travelling (Dist: 1, Battery left: 60)
+Tick: 166 ASSIGNED: Request 57 Robot 6 Route cost: 32
+Tick: 167 REQUEST ARRIVED: ID 59 at Loc 28 [MEDICAL, Urgency: 1]
+Tick: 167 Robot 2 travelling (Dist: 1, Battery left: 79)
+Tick: 167 Robot 5 travelling (Dist: 1, Battery left: 68)
+Tick: 167 Robot 6 travelling (Dist: 1, Battery left: 56)
+Tick: 167 Robot 8 travelling (Dist: 1, Battery left: 84)
+Tick: 167 Robot 9 travelling (Dist: 1, Battery left: 84)
+Tick: 167 Robot 10 travelling (Dist: 1, Battery left: 92)
+Tick: 167 Robot 11 travelling (Dist: 1, Battery left: 58)
+Tick: 167 Robot 12 travelling (Dist: 1, Battery left: 59)
+Tick: 167 ASSIGNED: Request 59 Robot 1 Route cost: 21
+Tick: 168 Robot 1 travelling (Dist: 1, Battery left: 99)
+Tick: 168 Robot 2 travelling (Dist: 1, Battery left: 78)
+Tick: 168 Robot 5 travelling (Dist: 1, Battery left: 67)
+Tick: 168 Robot 6 travelling (Dist: 1, Battery left: 55)
+Tick: 168 Robot 8 travelling (Dist: 1, Battery left: 83)
+Tick: 168 Robot 9 travelling (Dist: 1, Battery left: 83)
+Tick: 168 Robot 9 arrived at Location 50 Performing Request 53
+Tick: 168 Robot 10 travelling (Dist: 1, Battery left: 91)
+Tick: 168 Robot 11 travelling (Dist: 1, Battery left: 57)
+Tick: 168 Robot 11 arrived at Location 11 Performing Request 52
+Tick: 168 Robot 12 travelling (Dist: 1, Battery left: 58)
+Tick: 169 REQUEST ARRIVED: ID 60 at Loc 17 [SEARCH, Urgency: 1]
+Tick: 169 Robot 1 travelling (Dist: 1, Battery left: 98)
+Tick: 169 Robot 2 travelling (Dist: 1, Battery left: 77)
+Tick: 169 Robot 5 travelling (Dist: 1, Battery left: 66)
+Tick: 169 Robot 6 travelling (Dist: 1, Battery left: 54)
+Tick: 169 Robot 8 travelling (Dist: 1, Battery left: 82)
+Tick: 169 Robot 9 working on Request 53 (Ticks left: 7, Battery: 81)
+Tick: 169 Robot 10 travelling (Dist: 1, Battery left: 90)
+Tick: 169 Robot 11 working on Request 52 (Ticks left: 4, Battery: 55)
+Tick: 169 Robot 12 travelling (Dist: 1, Battery left: 57)
+Tick: 170 Robot 1 travelling (Dist: 1, Battery left: 97)
+Tick: 170 Robot 2 travelling (Dist: 1, Battery left: 76)
+Tick: 170 Robot 5 travelling (Dist: 1, Battery left: 65)
+Tick: 170 Robot 6 travelling (Dist: 1, Battery left: 53)
+Tick: 170 Robot 8 travelling (Dist: 1, Battery left: 81)
+Tick: 170 Robot 9 working on Request 53 (Ticks left: 6, Battery: 79)
+Tick: 170 Robot 10 travelling (Dist: 1, Battery left: 89)
+Tick: 170 Robot 11 working on Request 52 (Ticks left: 3, Battery: 53)
+Tick: 170 Robot 12 travelling (Dist: 1, Battery left: 56)
+Tick: 171 Robot 1 travelling (Dist: 1, Battery left: 96)
+Tick: 171 Robot 2 travelling (Dist: 1, Battery left: 75)
+Tick: 171 Robot 5 travelling (Dist: 1, Battery left: 64)
+Tick: 171 Robot 6 travelling (Dist: 1, Battery left: 52)
+Tick: 171 Robot 8 travelling (Dist: 1, Battery left: 80)
+Tick: 171 Robot 9 working on Request 53 (Ticks left: 5, Battery: 77)
+Tick: 171 Robot 10 travelling (Dist: 1, Battery left: 88)
+Tick: 171 Robot 11 working on Request 52 (Ticks left: 2, Battery: 51)
+Tick: 171 Robot 12 travelling (Dist: 1, Battery left: 55)
+Tick: 172 Robot 1 travelling (Dist: 1, Battery left: 95)
+Tick: 172 Robot 2 travelling (Dist: 1, Battery left: 74)
+Tick: 172 Robot 5 travelling (Dist: 1, Battery left: 63)
+Tick: 172 Robot 6 travelling (Dist: 1, Battery left: 51)
+Tick: 172 Robot 8 travelling (Dist: 1, Battery left: 79)
+Tick: 172 Robot 9 working on Request 53 (Ticks left: 4, Battery: 75)
+Tick: 172 Robot 10 travelling (Dist: 1, Battery left: 87)
+Tick: 172 Robot 10 arrived at Location 28 Performing Request 51
+Tick: 172 Robot 11 working on Request 52 (Ticks left: 1, Battery: 49)
+Tick: 172 Completed: Robot 11 finished Request 52 Response time: 20 ticks
+Tick: 172 Robot 12 travelling (Dist: 1, Battery left: 54)
+Tick: 172 ASSIGNED: Request 55 Robot 11 Route cost: 18
+Tick: 173 Robot 1 travelling (Dist: 1, Battery left: 94)
+Tick: 173 Robot 2 travelling (Dist: 1, Battery left: 73)
+Tick: 173 Robot 5 travelling (Dist: 1, Battery left: 62)
+Tick: 173 Robot 5 arrived at Location 37 Performing Request 56
+Tick: 173 Robot 6 travelling (Dist: 1, Battery left: 50)
+Tick: 173 Robot 8 travelling (Dist: 1, Battery left: 78)
+Tick: 173 Robot 9 working on Request 53 (Ticks left: 3, Battery: 73)
+Tick: 173 Robot 10 working on Request 51 (Ticks left: 6, Battery: 85)
+Tick: 173 Robot 11 travelling (Dist: 1, Battery left: 48)
+Tick: 173 Robot 12 travelling (Dist: 1, Battery left: 53)
+Tick: 174 Robot 1 travelling (Dist: 1, Battery left: 93)
+Tick: 174 Robot 2 travelling (Dist: 1, Battery left: 72)
+Tick: 174 Robot 5 working on Request 56 (Ticks left: 2, Battery: 60)
+Tick: 174 Robot 6 travelling (Dist: 1, Battery left: 49)
+Tick: 174 Robot 8 travelling (Dist: 1, Battery left: 77)
+Tick: 174 Robot 8 arrived at Location 35 Performing Request 54
+Tick: 174 Robot 9 working on Request 53 (Ticks left: 2, Battery: 71)
+Tick: 174 Robot 10 working on Request 51 (Ticks left: 5, Battery: 83)
+Tick: 174 Robot 11 travelling (Dist: 1, Battery left: 47)
+Tick: 174 Robot 12 travelling (Dist: 1, Battery left: 52)
+Tick: 175 Event: Station 46 UP
+Tick: 175 Robot 1 travelling (Dist: 1, Battery left: 92)
+Tick: 175 Robot 2 travelling (Dist: 1, Battery left: 71)
+Tick: 175 Robot 5 working on Request 56 (Ticks left: 1, Battery: 58)
+Tick: 175 Completed: Robot 5 finished Request 56 Response time: 12 ticks
+Tick: 175 Robot 6 travelling (Dist: 1, Battery left: 48)
+Tick: 175 Robot 8 working on Request 54 (Ticks left: 2, Battery: 75)
+Tick: 175 Robot 9 working on Request 53 (Ticks left: 1, Battery: 69)
+Tick: 175 Completed: Robot 9 finished Request 53 Response time: 14 ticks
+Tick: 175 Robot 10 working on Request 51 (Ticks left: 4, Battery: 81)
+Tick: 175 Robot 11 travelling (Dist: 1, Battery left: 46)
+Tick: 175 Robot 12 travelling (Dist: 1, Battery left: 51)
+Tick: 175 ASSIGNED: Request 60 Robot 9 Route cost: 31
+Tick: 176 Robot 1 travelling (Dist: 1, Battery left: 91)
+Tick: 176 Robot 2 travelling (Dist: 1, Battery left: 70)
+Tick: 176 Robot 6 travelling (Dist: 1, Battery left: 47)
+Tick: 176 Robot 8 working on Request 54 (Ticks left: 1, Battery: 73)
+Tick: 176 Completed: Robot 8 finished Request 54 Response time: 15 ticks
+Tick: 176 Robot 9 travelling (Dist: 1, Battery left: 68)
+Tick: 176 Robot 10 working on Request 51 (Ticks left: 3, Battery: 79)
+Tick: 176 Robot 11 travelling (Dist: 1, Battery left: 45)
+Tick: 176 Robot 12 travelling (Dist: 1, Battery left: 50)
+Tick: 177 Robot 1 travelling (Dist: 1, Battery left: 90)
+Tick: 177 Robot 2 travelling (Dist: 1, Battery left: 69)
+Tick: 177 Robot 6 travelling (Dist: 1, Battery left: 46)
+Tick: 177 Robot 9 travelling (Dist: 1, Battery left: 67)
+Tick: 177 Robot 10 working on Request 51 (Ticks left: 2, Battery: 77)
+Tick: 177 Robot 11 travelling (Dist: 1, Battery left: 44)
+Tick: 177 Robot 12 travelling (Dist: 1, Battery left: 49)
+Tick: 178 Robot 1 travelling (Dist: 1, Battery left: 89)
+Tick: 178 Robot 2 travelling (Dist: 1, Battery left: 68)
+Tick: 178 Robot 2 arrived at Location 20 Performing Request 58
+Tick: 178 Robot 6 travelling (Dist: 1, Battery left: 45)
+Tick: 178 Robot 9 travelling (Dist: 1, Battery left: 66)
+Tick: 178 Robot 10 working on Request 51 (Ticks left: 1, Battery: 75)
+Tick: 178 Completed: Robot 10 finished Request 51 Response time: 29 ticks
+Tick: 178 Robot 11 travelling (Dist: 1, Battery left: 43)
+Tick: 178 Robot 12 travelling (Dist: 1, Battery left: 48)
+Tick: 178 Robot 12 arrived at Location 50 Performing Request 46
+Tick: 179 Robot 1 travelling (Dist: 1, Battery left: 88)
+Tick: 179 Robot 2 working on Request 58 (Ticks left: 4, Battery: 66)
+Tick: 179 Robot 6 travelling (Dist: 1, Battery left: 44)
+Tick: 179 Robot 9 travelling (Dist: 1, Battery left: 65)
+Tick: 179 Robot 11 travelling (Dist: 1, Battery left: 42)
+Tick: 179 Robot 12 working on Request 46 (Ticks left: 5, Battery: 46)
+Tick: 180 Robot 1 travelling (Dist: 1, Battery left: 87)
+Tick: 180 Robot 2 working on Request 58 (Ticks left: 3, Battery: 64)
+Tick: 180 Robot 6 travelling (Dist: 1, Battery left: 43)
+Tick: 180 Robot 9 travelling (Dist: 1, Battery left: 64)
+Tick: 180 Robot 11 travelling (Dist: 1, Battery left: 41)
+Tick: 180 Robot 12 working on Request 46 (Ticks left: 4, Battery: 44)
+Tick: 181 Robot 1 travelling (Dist: 1, Battery left: 86)
+Tick: 181 Robot 2 working on Request 58 (Ticks left: 2, Battery: 62)
+Tick: 181 Robot 6 travelling (Dist: 1, Battery left: 42)
+Tick: 181 Robot 9 travelling (Dist: 1, Battery left: 63)
+Tick: 181 Robot 11 travelling (Dist: 1, Battery left: 40)
+Tick: 181 Robot 12 working on Request 46 (Ticks left: 3, Battery: 42)
+Tick: 182 Robot 1 travelling (Dist: 1, Battery left: 85)
+Tick: 182 Robot 2 working on Request 58 (Ticks left: 1, Battery: 60)
+Tick: 182 Completed: Robot 2 finished Request 58 Response time: 18 ticks
+Tick: 182 Robot 6 travelling (Dist: 1, Battery left: 41)
+Tick: 182 Robot 9 travelling (Dist: 1, Battery left: 62)
+Tick: 182 Robot 11 travelling (Dist: 1, Battery left: 39)
+Tick: 182 Robot 12 working on Request 46 (Ticks left: 2, Battery: 40)
+Tick: 183 Robot 1 travelling (Dist: 1, Battery left: 84)
+Tick: 183 Robot 6 travelling (Dist: 1, Battery left: 40)
+Tick: 183 Robot 9 travelling (Dist: 1, Battery left: 61)
+Tick: 183 Robot 11 travelling (Dist: 1, Battery left: 38)
+Tick: 183 Robot 12 working on Request 46 (Ticks left: 1, Battery: 38)
+Tick: 183 Completed: Robot 12 finished Request 46 Response time: 49 ticks
+Tick: 183 Low Battery: Robot 12 38/110 heading to Station 51
+Tick: 184 Robot 1 travelling (Dist: 1, Battery left: 83)
+Tick: 184 Robot 6 travelling (Dist: 1, Battery left: 39)
+Tick: 184 Robot 9 travelling (Dist: 1, Battery left: 60)
+Tick: 184 Robot 11 travelling (Dist: 1, Battery left: 37)
+Tick: 184 Robot 12 returning to Station 51 Dist: 1, Battery left: 37
+Tick: 185 Robot 1 travelling (Dist: 1, Battery left: 82)
+Tick: 185 Robot 6 travelling (Dist: 1, Battery left: 38)
+Tick: 185 Robot 9 travelling (Dist: 1, Battery left: 59)
+Tick: 185 Robot 11 travelling (Dist: 1, Battery left: 36)
+Tick: 185 Robot 12 returning to Station 51 Dist: 1, Battery left: 36
+Tick: 186 Robot 1 travelling (Dist: 1, Battery left: 81)
+Tick: 186 Robot 6 travelling (Dist: 1, Battery left: 37)
+Tick: 186 Robot 9 travelling (Dist: 1, Battery left: 58)
+Tick: 186 Robot 11 travelling (Dist: 1, Battery left: 35)
+Tick: 186 Robot 12 returning to Station 51 Dist: 1, Battery left: 35
+Tick: 187 Robot 1 travelling (Dist: 1, Battery left: 80)
+Tick: 187 Robot 6 travelling (Dist: 1, Battery left: 36)
+Tick: 187 Robot 9 travelling (Dist: 1, Battery left: 57)
+Tick: 187 Robot 11 travelling (Dist: 1, Battery left: 34)
+Tick: 187 Robot 12 returning to Station 51 Dist: 1, Battery left: 34
+Tick: 188 Robot 1 travelling (Dist: 1, Battery left: 79)
+Tick: 188 Robot 1 arrived at Location 28 Performing Request 59
+Tick: 188 Robot 6 travelling (Dist: 1, Battery left: 35)
+Tick: 188 Robot 9 travelling (Dist: 1, Battery left: 56)
+Tick: 188 Robot 11 travelling (Dist: 1, Battery left: 33)
+Tick: 188 Robot 12 returning to Station 51 Dist: 1, Battery left: 33
+Tick: 189 Robot 1 working on Request 59 (Ticks left: 5, Battery: 77)
+Tick: 189 Robot 6 travelling (Dist: 1, Battery left: 34)
+Tick: 189 Robot 9 travelling (Dist: 1, Battery left: 55)
+Tick: 189 Robot 11 travelling (Dist: 1, Battery left: 32)
+Tick: 189 Robot 12 returning to Station 51 Dist: 1, Battery left: 32
+Tick: 190 Event: Robot 7 came online
+Tick: 190 Robot 1 working on Request 59 (Ticks left: 4, Battery: 75)
+Tick: 190 Robot 6 travelling (Dist: 1, Battery left: 33)
+Tick: 190 Robot 9 travelling (Dist: 1, Battery left: 54)
+Tick: 190 Robot 11 travelling (Dist: 1, Battery left: 31)
+Tick: 190 Robot 11 arrived at Location 49 Performing Request 55
+Tick: 190 Robot 12 returning to Station 51 Dist: 1, Battery left: 31
+Tick: 190 Robot 12 reached Station 51 Recharging
+Tick: 191 Robot 1 working on Request 59 (Ticks left: 3, Battery: 73)
+Tick: 191 Robot 6 travelling (Dist: 1, Battery left: 32)
+Tick: 191 Robot 9 travelling (Dist: 1, Battery left: 53)
+Tick: 191 Robot 11 working on Request 55 (Ticks left: 7, Battery: 29)
+Tick: 192 Robot 1 working on Request 59 (Ticks left: 2, Battery: 71)
+Tick: 192 Robot 6 travelling (Dist: 1, Battery left: 31)
+Tick: 192 Robot 9 travelling (Dist: 1, Battery left: 52)
+Tick: 192 Robot 11 working on Request 55 (Ticks left: 6, Battery: 27)
+Tick: 193 Robot 1 working on Request 59 (Ticks left: 1, Battery: 69)
+Tick: 193 Completed: Robot 1 finished Request 59 Response time: 26 ticks
+Tick: 193 Robot 6 travelling (Dist: 1, Battery left: 30)
+Tick: 193 Robot 9 travelling (Dist: 1, Battery left: 51)
+Tick: 193 Robot 11 working on Request 55 (Ticks left: 5, Battery: 25)
+Tick: 194 Robot 6 travelling (Dist: 1, Battery left: 29)
+Tick: 194 Robot 9 travelling (Dist: 1, Battery left: 50)
+Tick: 194 Robot 11 working on Request 55 (Ticks left: 4, Battery: 23)
+Tick: 195 Robot 6 travelling (Dist: 1, Battery left: 28)
+Tick: 195 Robot 9 travelling (Dist: 1, Battery left: 49)
+Tick: 195 Robot 11 working on Request 55 (Ticks left: 3, Battery: 21)
+Tick: 196 Robot 6 travelling (Dist: 1, Battery left: 27)
+Tick: 196 Robot 9 travelling (Dist: 1, Battery left: 48)
+Tick: 196 Robot 11 working on Request 55 (Ticks left: 2, Battery: 19)
+Tick: 197 Robot 6 travelling (Dist: 1, Battery left: 26)
+Tick: 197 Robot 9 travelling (Dist: 1, Battery left: 47)
+Tick: 197 Robot 11 working on Request 55 (Ticks left: 1, Battery: 17)
+Tick: 197 Completed: Robot 11 finished Request 55 Response time: 36 ticks
+Tick: 197 Low Battery: Robot 11 17/110 heading to Station 34
+Tick: 198 Robot 6 travelling (Dist: 1, Battery left: 25)
+Tick: 198 Robot 6 arrived at Location 43 Performing Request 57
+Tick: 198 Robot 9 travelling (Dist: 1, Battery left: 46)
+Tick: 198 Robot 11 returning to Station 34 Dist: 1, Battery left: 16
+Tick: 199 Robot 6 working on Request 57 (Ticks left: 6, Battery: 23)
+Tick: 199 Robot 9 travelling (Dist: 1, Battery left: 45)
+Tick: 199 Robot 11 returning to Station 34 Dist: 1, Battery left: 15
+Tick: 199 Robot 11 reached Station 34 Recharging
+Tick: 200 Robot 6 working on Request 57 (Ticks left: 5, Battery: 21)
+Tick: 200 Robot 9 travelling (Dist: 1, Battery left: 44)
+Tick: 201 Robot 6 working on Request 57 (Ticks left: 4, Battery: 19)
+Tick: 201 Robot 9 travelling (Dist: 1, Battery left: 43)
+Tick: 202 Robot 6 working on Request 57 (Ticks left: 3, Battery: 17)
+Tick: 202 Robot 9 travelling (Dist: 1, Battery left: 42)
+Tick: 203 Robot 6 working on Request 57 (Ticks left: 2, Battery: 15)
+Tick: 203 Robot 9 travelling (Dist: 1, Battery left: 41)
+Tick: 204 Robot 6 working on Request 57 (Ticks left: 1, Battery: 13)
+Tick: 204 Completed: Robot 6 finished Request 57 Response time: 40 ticks
+Tick: 204 Robot 9 travelling (Dist: 1, Battery left: 40)
+Tick: 204 Low Battery: Robot 6 13/150 heading to Station 36
+Tick: 205 Robot 6 returning to Station 36 Dist: 1, Battery left: 12
+Tick: 205 Robot 9 travelling (Dist: 1, Battery left: 39)
+Tick: 206 Robot 6 returning to Station 36 Dist: 1, Battery left: 11
+Tick: 206 Robot 9 travelling (Dist: 1, Battery left: 38)
+Tick: 206 Robot 9 arrived at Location 17 Performing Request 60
+Tick: 206 Robot 12 fully charged 110/110 Available
+Tick: 207 Robot 6 returning to Station 36 Dist: 1, Battery left: 10
+Tick: 207 Robot 9 working on Request 60 (Ticks left: 4, Battery: 36)
+Tick: 208 Robot 6 returning to Station 36 Dist: 1, Battery left: 9
+Tick: 208 Robot 9 working on Request 60 (Ticks left: 3, Battery: 34)
+Tick: 209 Robot 6 returning to Station 36 Dist: 1, Battery left: 8
+Tick: 209 Robot 9 working on Request 60 (Ticks left: 2, Battery: 32)
+Tick: 210 Event: Connection 9 UNBLOCKED
+Tick: 210 Robot 6 returning to Station 36 Dist: 1, Battery left: 7
+Tick: 210 Robot 9 working on Request 60 (Ticks left: 1, Battery: 30)
+Tick: 210 Completed: Robot 9 finished Request 60 Response time: 41 ticks
+Tick: 210 Low Battery: Robot 9 30/90 heading to Station 16
+
+---- FINAL SIMULATION STATISTICS ----
+Total Ticks Run: 211
+Requests Completed: 60
+Requests Failed: 0
+Requests Remaining: 0
+Max Response Time: 95 ticks
+Total Distance Cost: 809
+Total Battery Consumed: 1407
+Conflicts / Reassignments: 2
